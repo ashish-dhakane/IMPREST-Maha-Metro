@@ -1,0 +1,169 @@
+.heading {
+  padding: 3px;
+  background-color: #3d3d70;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+}
+.mt20 {
+  margin-top: 20px;
+}
+.m0 {
+  margin: 0px !important;
+}
+.cancel {
+  background-color: red !important;
+}
+.flex {
+  display: flex;
+  gap: 10px;
+}
+
+.textFontHistory {
+  font-family: OpenSansMedium;
+  font-size: 13px;
+  line-height: 16px;
+  color: #20102b;
+  text-align: left;
+  margin: 10px 0px;
+  display: block;
+  font-weight: 700;
+}
+.form-grid {
+  box-sizing: border-box;
+  width: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(345px, 1fr));
+  gap: 10px;
+}
+.train-placement-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0px;
+  border: 1px solid black;
+}
+.train-placement-table tr {
+  padding: 8px;
+  border: 1px solid black;
+  text-align: center;
+}
+.train-placement-table tr th {
+  background-color: #3d3d70;
+  color: white;
+  font-size: 14px;
+  border: 1px solid black;
+}
+.train-placement-table tr td {
+  font-size: 12px;
+  border: 1px solid black;
+}
+.addbutton {
+  border-radius: 10px;
+  background-color: #4a5891;
+  color: white;
+  width: 80px;
+  padding: 5px;
+}
+.tablebutton {
+  border-radius: 10px;
+  width: auto;
+  padding: 4px 13px;
+  background-color: #4572b4;
+  color: white;
+}
+.inputField select {
+  height: 35px;
+  font-size: 13px;
+  padding-left: 14px;
+  padding-top: 4px;
+}
+.train-placement-table tr td button {
+  padding: 3px 11px;
+  background-color: #4572b4;
+  color: white;
+}
+.flex-list {
+  display: flex;
+  justify-content: space-between;
+  width: 95%;
+  margin-top: 10px;
+}
+.flex-list p {
+  font-family: OpenSansMedium;
+  font-size: 14px;
+  line-height: 16px;
+  color: #20102b;
+  text-align: left;
+  margin-bottom: 5px;
+  display: block;
+}
+.flex-list div button {
+  width: 50px;
+  border-radius: 5px;
+}
+.flex-shunt {
+  display: flex !important;
+  justify-content: flex-start !important;
+  gap: 10px;
+}
+.flex-box label {
+  font-family: OpenSansMedium;
+  font-size: 14px;
+  line-height: 16px;
+  color: #20102b;
+  text-align: left;
+  margin-bottom: 5px;
+  margin-right: 5px;
+}
+.flex-footer {
+  display: flex;
+  justify-content: space-between;
+  width: 95%;
+  margin-top: 10px;
+}
+.flex-footer button {
+  height: 4vh;
+  margin-top: 5px;
+}
+.flex-footer div p {
+  font-family: OpenSansMedium;
+  font-size: 12px;
+  line-height: 16px;
+  color: #20102b;
+  text-align: left;
+  margin-bottom: 5px;
+  display: block;
+}
+.form-flex {
+  display: flex !important;
+  gap: 20px;
+  margin-top: 10px;
+}
+.form-flex label {
+  font-family: OpenSansMedium;
+  font-size: 14px;
+  line-height: 16px;
+  color: #20102b;
+  text-align: left;
+  width: 200px;
+  margin-bottom: 5px;
+  display: block;
+  font-weight: 700 !important;
+  margin-top: 9px;
+}
+.flex-date {
+  width: 455px;
+  min-height: 40px;
+}
+.form-flex input[type="text"]:disabled {
+  height: 38px !important;
+}
+.form-flex input {
+  width: 15px;
+  margin-top: 10px;
+}
+.flex-end {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 20px;
+}

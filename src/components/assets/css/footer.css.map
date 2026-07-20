@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AAAA,2BAA2B;AAW3B,yBAAyB;AAEzB,kBAAkB;ACZlB,MAAO;EACH,UAAU,EAAE,MAAM;EAClB,OAAO,EAAE,SAAS;EAClB,UAAU,EAAE,OAAO;EACnB,QAAE;IACE,MAAM,EAAE,CAAC;IACT,OAAO,EAAE,CAAC;IACV,WAAW,EDQL,gBAAgB;ICPtB,WAAW,EAAE,GAAG;IAChB,SAAS,EAAE,IAAI;IACf,WAAW,EAAE,IAAI;IACjB,KAAK,EDLF,OAAO",
+"sources": ["../../scss/global/_variables.scss","../../scss/global/footer.scss"],
+"names": [],
+"file": "footer.css"
+}

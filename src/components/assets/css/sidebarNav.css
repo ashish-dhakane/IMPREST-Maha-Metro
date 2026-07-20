@@ -1,0 +1,495 @@
+@font-face {
+    font-family: OpenSansRegular;
+    src: url(../fonts/OpenSans-Regular.eot);
+    src: url(../fonts/OpenSans-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Regular.woff2) format("woff2"), url(../fonts/OpenSans-Regular.woff) format("woff"), url(../fonts/OpenSans-Regular.ttf) format("truetype"), url(../fonts/OpenSans-Regular.svg#OpenSans-Regular) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansSemiBold;
+    src: url(../fonts/OpenSans-SemiBold.eot);
+    src: url(../fonts/OpenSans-SemiBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-SemiBold.woff2) format("woff2"), url(../fonts/OpenSans-SemiBold.woff) format("woff"), url(../fonts/OpenSans-SemiBold.ttf) format("truetype"), url(../fonts/OpenSans-SemiBold.svg#OpenSans-SemiBold) format("svg");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansMedium;
+    src: url(../fonts/OpenSans-Medium.eot);
+    src: url(../fonts/OpenSans-Medium.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Medium.woff2) format("woff2"), url(../fonts/OpenSans-Medium.woff) format("woff"), url(../fonts/OpenSans-Medium.ttf) format("truetype"), url(../fonts/OpenSans-Medium.svg#OpenSans-Medium) format("svg");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansBold;
+    src: url(../fonts/OpenSans-Bold.eot);
+    src: url(../fonts/OpenSans-Bold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Bold.woff2) format("woff2"), url(../fonts/OpenSans-Bold.woff) format("woff"), url(../fonts/OpenSans-Bold.ttf) format("truetype"), url(../fonts/OpenSans-Bold.svg#OpenSans-Bold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansExtraBold;
+    src: url(../fonts/OpenSans-ExtraBold.eot);
+    src: url(../fonts/OpenSans-ExtraBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-ExtraBold.woff2) format("woff2"), url(../fonts/OpenSans-ExtraBold.woff) format("woff"), url(../fonts/OpenSans-ExtraBold.ttf) format("truetype"), url(../fonts/OpenSans-ExtraBold.svg#OpenSans-ExtraBold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+/* @font-face {
+    font-family: icomoon;
+    src: url(../fonts/icomoon.eot?2cr9hq);
+    src: url(../fonts/icomoon.eot?2cr9hq#iefix) format("embedded-opentype"), url(../fonts/icomoon.ttf?2cr9hq) format("truetype"), url(../fonts/icomoon.woff?2cr9hq) format("woff"), url(../fonts/icomoon.svg?2cr9hq#icomoon) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block
+}
+
+[class*=" icon-"],
+[class^=icon-] {
+    font-family: icomoon !important;
+    speak: never;
+    font-style: normal;
+    font-weight: 400;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+.icon-close:before {
+    content: "\e91d"
+}
+
+.icon-refresh:before {
+    content: "\e91e"
+}
+
+.icon-add:before {
+    content: "\e91c"
+}
+
+.icon-add-user:before {
+    content: "\e918"
+}
+
+.icon-update:before {
+    content: "\e919"
+}
+
+.icon-delete:before {
+    content: "\e91a"
+}
+
+.icon-edit:before {
+    content: "\e91b"
+}
+
+.icon-table:before {
+    content: "\e917"
+}
+
+.icon-join-inspection:before {
+    content: "\e910"
+}
+
+.icon-progress-report:before {
+    content: "\e911"
+}
+
+.icon-reports2:before {
+    content: "\e912"
+}
+
+.icon-failure-notification:before {
+    content: "\e913"
+}
+
+.icon-breakdown-notification:before {
+    content: "\e914"
+}
+
+.icon-schedule-maintenance:before {
+    content: "\e915"
+}
+
+.icon-monthly-report:before {
+    content: "\e916"
+}
+
+.icon-eye-open:before {
+    content: "\e90d"
+}
+
+.icon-eye-closed:before {
+    content: "\e90c"
+}
+
+.icon-bell:before {
+    content: "\e90b"
+}
+
+.icon-analytics:before {
+    content: "\e90e"
+}
+
+.icon-bell2:before {
+    content: "\e90f"
+}
+
+.icon-right-arrow2:before {
+    content: "\e908"
+}
+
+.icon-notification:before {
+    content: "\e905"
+}
+
+.icon-right-arrow:before {
+    content: "\e906"
+}
+
+.icon-joint-inspection:before {
+    content: "\e900"
+}
+
+.icon-maintenance:before {
+    content: "\e901"
+}
+
+.icon-dashboard:before {
+    content: "\e902"
+}
+
+.icon-logout:before {
+    content: "\e903"
+}
+
+.icon-reports:before {
+    content: "\e904"
+}
+
+.icon-setting:before {
+    content: "\e907"
+}
+
+.icon-search:before {
+    content: "\e909"
+}
+
+.icon-collaps:before {
+    content: "\e90a"
+} */
+
+#sidebar.collapsed .logowrap a .logoName {
+    opacity: 0;
+    visibility: hidden;
+    width: 0
+}
+
+#sidebar.collapsed .sidebar-link .menu-list li a span {
+    opacity: 0;
+    visibility: hidden;
+    width: 0
+}
+
+#sidebar.collapsed.open {
+    width: 260px
+}
+
+#sidebar.collapsed.open .logowrap a .logoName,
+#sidebar.collapsed.open .sidebar-link .menu-list li a span {
+    opacity: 1;
+    visibility: visible;
+    width: auto
+}
+
+nav {
+    /* z-index: 9; */
+    z-index: 12;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    /* background: #fff; */
+    background: #e5f1ff;
+    box-shadow: 0px 0px 0px 1px #00984c94;
+    width: 260px;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column
+}
+
+nav .logowrap {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    /* -ms-flex-pack: start; */
+    -ms-flex-pack: space-around;
+    /* justify-content: start; */
+    justify-content: space-around;
+    /* padding: 20px 10px */
+    padding: 10px 10px
+}
+
+nav .logowrap a {
+    display: -ms-flexbox;
+    display: flex
+}
+
+nav .logowrap a img {
+    width: 100%
+}
+
+nav.collapsed {
+    width: 80px
+}
+
+.sidebar-link {
+    position: relative;
+    height: 652px;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+.sidebar-link::-webkit-scrollbar {
+    width: 2px;
+}
+.sidebar-link::-webkit-scrollbar-track {
+    background: #d9d9d9;
+}
+.sidebar-link::-webkit-scrollbar-thumb {
+    background-color: #ff8933;
+    outline: 1px solid #ff8933;
+}
+.sidebar-link .menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap
+}
+
+.sidebar-link .menu-list li {
+    width: 100%;
+    position: relative
+}
+
+.sidebar-link .menu-list li.active {
+    background: #fbeadb
+}
+
+.sidebar-link .menu-list li.active a {
+    color: #343434;
+    font-family: OpenSansSemiBold
+}
+
+.sidebar-link .menu-list li.active a::before {
+    left: 0;
+    opacity: 1
+}
+
+.sidebar-link .menu-list li.active.has-submenu .icon-right-arrow2 {
+    -ms-transform: rotate(-90deg);
+    transform: rotate(-90deg);
+    color: #ff8933
+}
+
+.sidebar-link .menu-list li.has-submenu .icon-right-arrow2 {
+    position: absolute;
+    right: 15px;
+    top: 20px;
+    font-size: 18px;
+    line-height: 18px;
+    color: #ff8933;
+    -ms-transform: rotate(90deg);
+    transform: rotate(90deg)
+}
+
+.sidebar-link .menu-list li a {
+    /* padding: 0 30px 0 30px; */
+    padding: 0 15px 0 29px;
+    text-decoration: none;
+    color: #747474;
+    font-family: OpenSansMedium;
+    text-align: left;
+    font-size: 14px;
+    line-height: 16px;
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 56px
+}
+
+/* .sidebar-link .menu-list li a:before { */
+.sidebar-link .menu-list li:hover a:before {
+    position: absolute;
+    content: "";
+    padding: 0;
+    margin: 0;
+    /* left: -5px; */
+    left:0px;
+    top: 0;
+    background: #ff8933;
+    width: 5px;
+    height: 100%
+}
+
+.sidebar-link .menu-list li a span {
+    display: block
+}
+
+.sidebar-link .menu-list li a .icon {
+    padding-right: 12px;
+    /* font-size: 18px; */
+    font-size: 25px;
+    width: 26px;
+    /* width: 30px; */
+}
+
+.sidebar-link .menu-list li a .icon.icon-bell:before {
+    font-size: 22px;
+    margin-left: -5px
+}
+
+.sidebar-link .menu-list li a .icon.icon-analytics:before {
+    font-size: 26px;
+    margin-left: -10px
+}
+
+.sidebar-link .menu-list li a .icon.icon-logout:before {
+    margin-left: -7px
+}
+
+.sidebar-link .menu-list li .submenu {
+    display: none;
+    background: #fffbf8
+}
+
+.sidebar-link .menu-list li .submenu.open {
+    display: block
+}
+
+.sidebar-link .menu-list li .submenu li a {
+    display: block;
+    font-size: 13px;
+    line-height: 18px;
+    font-family: OpenSansRegular;
+    /* height: 40px; */
+    height:auto !important;
+    padding: 10px 10px 10px 50px
+}
+
+.sidebar-link .menu-list li .submenu li a:before {
+    background: #ffc499
+}
+
+.sidebar-link .menu-list li .submenu li.active a,
+.sidebar-link .menu-list li .submenu li:hover a {
+    background: #fff4eb;
+    color: #ff8933
+}
+#sidebar.collapsed .sidebar-link #menuNew li span.icn {
+    opacity: 1;
+    visibility: visible;
+    /* width: 20px; */
+}
+#menuNew li span.icn em {
+    font-size: 26px;
+    opacity: 1;
+    /* width: 0; */
+}
+#menuNew li span.menuTitle {
+    margin-left: 11px;
+    /* visibility: hidden; */
+    font-size: 15px;
+}
+.rotated {
+    transform: rotate(90deg);
+    transition: transform 0.3s ease;
+}
+@media only screen and (max-width:1080px) {
+    .popUpWidth30 {
+        max-width: 75% !important;
+    }
+    nav {
+        background: #ff8933;
+        width: 300px
+    }
+
+    nav .logowrap {
+        display: none
+    }
+
+    nav.collapsed {
+        width: 300px;
+        left: -300px
+    }
+
+    .sidebar-link {
+        padding-top: 56px;
+        transition: all .4s ease
+    }
+
+    .sidebar-link .menu-list li.active {
+        background: #fff
+    }
+
+    .sidebar-link .menu-list li.active a {
+        color: #ff8933
+    }
+
+    .sidebar-link .menu-list li.active a .icon {
+        color: #ff8933
+    }
+
+    .sidebar-link .menu-list li.has-submenu .icon-right-arrow2 {
+        color: #fff;
+        right: 10px;
+        top: 15px
+    }
+
+    .sidebar-link .menu-list li a {
+        color: #fff;
+        padding-left: 20px;
+        height: 50px;
+        font-size: 13px;
+        line-height: 15px
+    }
+
+    .sidebar-link .menu-list li a:before {
+        display: none
+    }
+
+    .sidebar-link .menu-list li a .icon {
+        color: #fff
+    }
+
+    .sidebar-link .menu-list li .submenu li a {
+        color: #000
+    }
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}

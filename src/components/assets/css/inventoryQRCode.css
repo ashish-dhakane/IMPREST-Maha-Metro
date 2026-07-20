@@ -1,0 +1,33 @@
+.inventryQRCode {
+  width: calc(20% - 10px);
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 10px 10px;
+}
+.imgDiv{
+  height: 200px !important;
+}
+@media screen and (max-width: 1080px) {
+  .inventryQRCode {
+    width: calc(100% - 10px);
+  }
+  /* .familyDetails {
+    width: calc(100% - 10px);
+  } */
+  /* .customInventoryImage {
+    width: calc(100% - 0px) !important;
+    padding-bottom: 8px !important;
+  } */
+  .customInventoryQRCode {
+    width: calc(100% - 0px) !important;
+  }
+  .customHead {
+    display: block !important;
+  }
+  .inventoryImage {
+    display: flex !important;
+    /* height:74% !important ; */
+    height: unset !important;
+  }
+}

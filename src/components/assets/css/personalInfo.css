@@ -1,0 +1,183 @@
+.personalInfo {
+  /* border-radius: 15px; */
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  /* height: 400px; */
+  /* padding: 20px; */
+  padding: 10px 10px;
+  /* width: calc(50% - 10px); */
+  width: calc(25% - 15px);
+  /* width: 100%; */
+}
+.personalInfo .head {
+  position: relative;
+  margin-bottom: 10px;
+}
+.personalInfo .head h2 {
+  font-size: 20px;
+  line-height: 20px;
+  color: #000;
+  text-align: left;
+  font-weight: 500;
+  padding-right: 50px;
+}
+.personalInfo .infoList {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  /* padding: 10px 10px; */
+  padding: 10px 0px;
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid #f1f1f1;
+}
+.personalInfo .infoList:last-child {
+  border-bottom: none !important;
+}
+.personalInfo .infoName {
+  /* display:flex;
+    justify-content: flex-start; */
+  gap: 10px;
+}
+.personalInfo h3 {
+  position: relative;
+  text-align: left;
+  color: #000;
+  /* font-family: Poppins; */
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  /* padding-bottom: 3px; */
+}
+.personalInfo p {
+  position: relative;
+  text-align: left;
+  color: #666;
+  /* font-family: Poppins;
+    font-size: 13px;
+    line-height: 16px;
+    font-weight: 400; */
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+  margin-bottom: 0px !important;
+}
+/* family details css */
+.familyDetails {
+  /* border-radius: 15px; */
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  /* height: 400px; */
+  /* padding: 20px; */
+  padding: 10px 10px;
+  /* width: calc(50% - 10px); */
+  width: calc(76% - 15px);
+  /* width: 100%; */
+}
+.familyDetails .head {
+  position: relative;
+  margin-bottom: 10px;
+}
+.familyDetails .head h2 {
+  font-size: 20px;
+  line-height: 20px;
+  color: #000;
+  text-align: left;
+  font-weight: 500;
+  padding-right: 50px;
+}
+.familyDetails .infoList {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  /* padding: 10px 10px; */
+  padding: 10px 0px;
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid #f1f1f1;
+}
+.familyDetails .infoList:last-child {
+  border-bottom: none !important;
+}
+.familyDetails .infoName {
+  /* display:flex;
+    justify-content: flex-start; */
+  gap: 10px;
+}
+.familyDetails h3 {
+  position: relative;
+  text-align: left;
+  color: #000;
+  /* font-family: Poppins; */
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  /* padding-bottom: 3px; */
+}
+.familyDetails p {
+  position: relative;
+  text-align: left;
+  color: #666;
+  /* font-family: Poppins;
+    font-size: 13px;
+    line-height: 16px;
+    font-weight: 400; */
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+  margin-bottom: 0px !important;
+}
+/* end family details */
+.customInventoryDetails {
+  /* width: calc(65% - 10px) !important; */
+  width: calc(55% - 10px) !important;
+  /* padding: 0px !important; */
+  background: rgb(255 255 255 / 0%) !important;
+  box-shadow: none !important;
+}
+.customInventoryImage {
+  /* width: calc(35% - 10px) !important; */
+  width: calc(25% - 10px) !important;
+  padding: 0px !important;
+}
+.customBtnEditInventory {
+  float: right !important;
+  margin: 0px !important;
+}
+.customListContentWrap {
+  overflow-y: hidden !important;
+}
+.inventoryImage {
+  display: flex !important;
+  height: auto;
+  margin: 50px 0px 25px 0px;
+}
+.w70 {
+  width: 70% !important;
+  gap: 2% !important;
+}
+@media screen and (max-width: 1080px) {
+  .personalInfo {
+    width: calc(100% - 10px);
+  }
+  .familyDetails {
+    width: calc(100% - 10px);
+  }
+  .customInventoryImage {
+    width: calc(100% - 0px) !important;
+    padding-bottom: 8px !important;
+  }
+  .customInventoryDetails {
+    width: calc(100% - 0px) !important;
+  }
+  .customHead {
+    display: block !important;
+  }
+  .inventoryImage {
+    display: flex !important;
+    /* height:74% !important ; */
+    height: unset !important;
+  }
+}

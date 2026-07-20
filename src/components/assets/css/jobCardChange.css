@@ -1,0 +1,371 @@
+@font-face {
+  font-family: OpenSansRegular;
+  src: url(../fonts/OpenSans-Regular.eot);
+  src: url(../fonts/OpenSans-Regular.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-Regular.woff2) format("woff2"),
+    url(../fonts/OpenSans-Regular.woff) format("woff"),
+    url(../fonts/OpenSans-Regular.ttf) format("truetype"),
+    url(../fonts/OpenSans-Regular.svg#OpenSans-Regular) format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansSemiBold;
+  src: url(../fonts/OpenSans-SemiBold.eot);
+  src: url(../fonts/OpenSans-SemiBold.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-SemiBold.woff2) format("woff2"),
+    url(../fonts/OpenSans-SemiBold.woff) format("woff"),
+    url(../fonts/OpenSans-SemiBold.ttf) format("truetype"),
+    url(../fonts/OpenSans-SemiBold.svg#OpenSans-SemiBold) format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansMedium;
+  src: url(../fonts/OpenSans-Medium.eot);
+  src: url(../fonts/OpenSans-Medium.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-Medium.woff2) format("woff2"),
+    url(../fonts/OpenSans-Medium.woff) format("woff"),
+    url(../fonts/OpenSans-Medium.ttf) format("truetype"),
+    url(../fonts/OpenSans-Medium.svg#OpenSans-Medium) format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansBold;
+  src: url(../fonts/OpenSans-Bold.eot);
+  src: url(../fonts/OpenSans-Bold.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-Bold.woff2) format("woff2"),
+    url(../fonts/OpenSans-Bold.woff) format("woff"),
+    url(../fonts/OpenSans-Bold.ttf) format("truetype"),
+    url(../fonts/OpenSans-Bold.svg#OpenSans-Bold) format("svg");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansExtraBold;
+  src: url(../fonts/OpenSans-ExtraBold.eot);
+  src: url(../fonts/OpenSans-ExtraBold.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-ExtraBold.woff2) format("woff2"),
+    url(../fonts/OpenSans-ExtraBold.woff) format("woff"),
+    url(../fonts/OpenSans-ExtraBold.ttf) format("truetype"),
+    url(../fonts/OpenSans-ExtraBold.svg#OpenSans-ExtraBold) format("svg");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* @font-face {
+  font-family: icomoon;
+  src: url(../fonts/icomoon.eot?c2denb);
+  src: url(../fonts/icomoon.eot?c2denb#iefix) format("embedded-opentype"),
+    url(../fonts/icomoon.ttf?c2denb) format("truetype"),
+    url(../fonts/icomoon.woff?c2denb) format("woff"),
+    url(../fonts/icomoon.svg?c2denb#icomoon) format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+[class*=" icon-"],
+[class^="icon-"] {
+  font-family: icomoon !important;
+  speak: never;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.icon-eye-open:before {
+  content: "\e90d";
+}
+.icon-eye-closed:before {
+  content: "\e90c";
+}
+.icon-bell:before {
+  content: "\e90b";
+}
+.icon-analytics:before {
+  content: "\e90e";
+}
+.icon-bell2:before {
+  content: "\e90f";
+}
+.icon-right-arrow2:before {
+  content: "\e908";
+}
+.icon-notification:before {
+  content: "\e905";
+}
+.icon-right-arrow:before {
+  content: "\e906";
+}
+.icon-joint-inspection:before {
+  content: "\e900";
+}
+.icon-maintenance:before {
+  content: "\e901";
+}
+.icon-dashboard:before {
+  content: "\e902";
+}
+.icon-logout:before {
+  content: "\e903";
+}
+.icon-reports:before {
+  content: "\e904";
+}
+.icon-setting:before {
+  content: "\e907";
+}
+.icon-search:before {
+  content: "\e909";
+}
+.icon-collaps:before {
+  content: "\e90a";
+} */
+.select2-container {
+  width: 100% !important;
+}
+.btnBlue {
+  border: 0;
+  outline: 0;
+  padding: 10px;
+  text-align: center;
+  font-family: OpenSansMedium;
+  color: #fff;
+  background: #448de1;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 12px;
+  line-height: 16px;
+  min-width: 120px;
+  cursor: pointer;
+}
+.btnBlue:hover {
+  background: #004ca3;
+}
+.btnOutline {
+  outline: 0;
+  border: 1px solid #ff8933;
+  padding: 3px 10px;
+  text-align: center;
+  font-family: OpenSansBold;
+  color: #ff8933;
+  background: #fff;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 12px;
+  line-height: 16px;
+  cursor: pointer;
+}
+.btnOutline:hover {
+  color: #fff;
+  background: #ff8933;
+}
+.op-description {
+  position: relative;
+  margin-bottom: 30px;
+  max-width: 700px;
+}
+.op-description .formWrap {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+  align-items: center;
+}
+.op-description .inputField input {
+  margin-bottom: 0;
+}
+.op-description .inputField .errorMsg {
+  bottom: -16px;
+}
+.op-description .btnWrap {
+  padding: 0;
+}
+.op-description .btnAddDescription {
+  padding: 16px 10px;
+  font-family: OpenSansMedium;
+  font-size: 12px;
+  line-height: 16px;
+  margin-left: 15px;
+  position: relative;
+  top: 3px;
+}
+.op-description ul {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  box-sizing: border-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -ms-flex-wrap: nowrap;
+  flex-wrap: nowrap;
+}
+.op-description ul li {
+  list-style: none;
+  border-left: 1px solid #f0f2f4;
+  border-bottom: 1px solid #f0f2f4;
+  padding: 8px 10px;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 13px;
+  line-height: 16px;
+  font-family: OpenSansRegular;
+}
+.op-description ul li.hidden {
+  display: none;
+}
+.op-description ul li:nth-child(even) {
+  background-color: #fbfcfe;
+}
+.op-description ul li:nth-child(odd) {
+  background-color: #fff;
+}
+.op-description ul li:last-of-type {
+  border-right: 1px solid #f0f2f4;
+}
+.inputField {
+  position: relative;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  display: -ms-flexbox;
+  display: flex;
+  margin-bottom: 20px;
+  width: 100%;
+}
+.inputField label {
+  font-family: OpenSansMedium;
+  font-size: 13px;
+  line-height: 16px;
+  color: #20102b;
+  text-align: left;
+  margin-bottom: 5px;
+  display: block;
+}
+.inputField label sup {
+  color: #ea3838;
+  padding-left: 2px;
+  position: relative;
+  top: 1px;
+}
+.inputField input {
+  padding: 11px 16px;
+  background: #fff;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+  outline: 0;
+  font-size: 14px;
+  line-height: 24px;
+  font-family: OpenSansMedium;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  width: 100%;
+}
+.inputField input[type="text"]:disabled {
+  background: #e5e5e5;
+}
+.inputField .errorMsg {
+  font-size: 12px;
+  line-height: 14px;
+  color: #de4343;
+  text-align: left;
+  font-family: OpenSansMedium;
+  position: absolute;
+  bottom: -13px;
+  left: 0;
+  display: none;
+}
+.head-sec {
+  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.head-sec h2.subHeading {
+  font-size: 16px;
+  font-family: OpenSansBold;
+  color: #000;
+  text-align: left;
+}
+.jcc-assginOpWrap {
+  position: relative;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+.jcc-materialReqWrap {
+  position: relative;
+  max-width: 700px;
+}
+.jcc-materialReqWrap .formWrap {
+  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 15px;
+  grid-gap: 15px;
+}
+.jcc-materialReqWrap .formWrap .btn-primary {
+  padding: 16px 10px;
+  font-family: OpenSansMedium;
+  font-size: 12px;
+  line-height: 16px;
+}
+.tbl-materials,
+.tbl-operation {
+  position: relative;
+}
+.tbl-materials table,
+.tbl-operation table {
+  width: 100%;
+}
+.tbl-materials tr:nth-child(odd),
+.tbl-operation tr:nth-child(odd) {
+  background: #fff;
+}
+.tbl-materials tr:nth-child(even),
+.tbl-operation tr:nth-child(even) {
+  background: #fbfcfe;
+}
+.tbl-materials td,
+.tbl-materials th,
+.tbl-operation td,
+.tbl-operation th {
+  padding: 14px 15px;
+  text-align: left;
+  border-top: 1px solid #f0f2f4;
+  border-left: 1px solid #f0f2f4;
+  font-size: 13px;
+  line-height: 16px;
+}
+.tbl-materials th,
+.tbl-operation th {
+  font-family: OpenSansSemiBold;
+  color: #121c2b;
+}
+.tbl-materials td,
+.tbl-operation td {
+  font-family: OpenSansRegular;
+  color: #343434;
+}
+.tbl-operation th:first-child {
+  width: 400px;
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

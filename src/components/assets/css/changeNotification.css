@@ -1,0 +1,1091 @@
+@keyframes fadein {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@font-face {
+    font-family: OpenSansRegular;
+    src: url(../fonts/OpenSans-Regular.eot);
+    src: url(../fonts/OpenSans-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Regular.woff2) format("woff2"), url(../fonts/OpenSans-Regular.woff) format("woff"), url(../fonts/OpenSans-Regular.ttf) format("truetype"), url(../fonts/OpenSans-Regular.svg#OpenSans-Regular) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansSemiBold;
+    src: url(../fonts/OpenSans-SemiBold.eot);
+    src: url(../fonts/OpenSans-SemiBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-SemiBold.woff2) format("woff2"), url(../fonts/OpenSans-SemiBold.woff) format("woff"), url(../fonts/OpenSans-SemiBold.ttf) format("truetype"), url(../fonts/OpenSans-SemiBold.svg#OpenSans-SemiBold) format("svg");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansMedium;
+    src: url(../fonts/OpenSans-Medium.eot);
+    src: url(../fonts/OpenSans-Medium.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Medium.woff2) format("woff2"), url(../fonts/OpenSans-Medium.woff) format("woff"), url(../fonts/OpenSans-Medium.ttf) format("truetype"), url(../fonts/OpenSans-Medium.svg#OpenSans-Medium) format("svg");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansBold;
+    src: url(../fonts/OpenSans-Bold.eot);
+    src: url(../fonts/OpenSans-Bold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Bold.woff2) format("woff2"), url(../fonts/OpenSans-Bold.woff) format("woff"), url(../fonts/OpenSans-Bold.ttf) format("truetype"), url(../fonts/OpenSans-Bold.svg#OpenSans-Bold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansExtraBold;
+    src: url(../fonts/OpenSans-ExtraBold.eot);
+    src: url(../fonts/OpenSans-ExtraBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-ExtraBold.woff2) format("woff2"), url(../fonts/OpenSans-ExtraBold.woff) format("woff"), url(../fonts/OpenSans-ExtraBold.ttf) format("truetype"), url(../fonts/OpenSans-ExtraBold.svg#OpenSans-ExtraBold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+/* @font-face {
+    font-family: icomoon;
+    src: url(../fonts/icomoon.eot?2cr9hq);
+    src: url(../fonts/icomoon.eot?2cr9hq#iefix) format("embedded-opentype"), url(../fonts/icomoon.ttf?2cr9hq) format("truetype"), url(../fonts/icomoon.woff?2cr9hq) format("woff"), url(../fonts/icomoon.svg?2cr9hq#icomoon) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block
+}
+
+[class*=" icon-"],
+[class^=icon-] {
+    font-family: icomoon !important;
+    speak: never;
+    font-style: normal;
+    font-weight: 400;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+.icon-close:before {
+    content: "\e91d"
+}
+
+.icon-refresh:before {
+    content: "\e91e"
+}
+
+.icon-add:before {
+    content: "\e91c"
+}
+
+.icon-add-user:before {
+    content: "\e918"
+}
+
+.icon-update:before {
+    content: "\e919"
+}
+
+.icon-delete:before {
+    content: "\e91a"
+}
+
+.icon-edit:before {
+    content: "\e91b"
+}
+
+.icon-table:before {
+    content: "\e917"
+}
+
+.icon-join-inspection:before {
+    content: "\e910"
+}
+
+.icon-progress-report:before {
+    content: "\e911"
+}
+
+.icon-reports2:before {
+    content: "\e912"
+}
+
+.icon-failure-notification:before {
+    content: "\e913"
+}
+
+.icon-breakdown-notification:before {
+    content: "\e914"
+}
+
+.icon-schedule-maintenance:before {
+    content: "\e915"
+}
+
+.icon-monthly-report:before {
+    content: "\e916"
+}
+
+.icon-eye-open:before {
+    content: "\e90d"
+}
+
+.icon-eye-closed:before {
+    content: "\e90c"
+}
+
+.icon-bell:before {
+    content: "\e90b"
+}
+
+.icon-analytics:before {
+    content: "\e90e"
+}
+
+.icon-bell2:before {
+    content: "\e90f"
+}
+
+.icon-right-arrow2:before {
+    content: "\e908"
+}
+
+.icon-notification:before {
+    content: "\e905"
+}
+
+.icon-right-arrow:before {
+    content: "\e906"
+}
+
+.icon-joint-inspection:before {
+    content: "\e900"
+}
+
+.icon-maintenance:before {
+    content: "\e901"
+}
+
+.icon-dashboard:before {
+    content: "\e902"
+}
+
+.icon-logout:before {
+    content: "\e903"
+}
+
+.icon-reports:before {
+    content: "\e904"
+}
+
+.icon-setting:before {
+    content: "\e907"
+}
+
+.icon-search:before {
+    content: "\e909"
+}
+
+.icon-collaps:before {
+    content: "\e90a"
+} */
+
+.select2-container {
+    width: 100% !important
+}
+
+.changeNotification .btnMaterial {
+    padding: 0;
+    -ms-flex-pack: end;
+    justify-content: end
+}
+.createNotification .btnMaterial {
+    padding: 0;
+    -ms-flex-pack: end;
+    justify-content: end
+}
+
+.btnOutline {
+    outline: 0;
+    border: 1px solid #ff8933;
+    padding: 3px 10px;
+    text-align: center;
+    font-family: OpenSansBold;
+    color: #ff8933;
+    background: #fff;
+    border-radius: 5px;
+    transition: all .3s ease;
+    font-size: 12px;
+    line-height: 16px;
+    cursor: pointer
+}
+
+.btnOutline:hover {
+    color: #fff;
+    background: #ff8933
+}
+
+.topInfo {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    width: 100%
+}
+
+@media only screen and (max-width:1080px) {
+    .topInfo {
+        -ms-flex-direction: column;
+        flex-direction: column;
+        margin-bottom: 10px
+    }
+}
+
+.topInfo .infoBox {
+    display: -ms-flexbox;
+    display: flex
+}
+
+@media only screen and (max-width:1080px) {
+    .topInfo .infoBox {
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        margin-bottom: 8px
+    }
+}
+
+.topInfo .infoBox label,
+.topInfo .infoBox span {
+    font-size: 14px;
+    line-height: 16px;
+    font-family: OpenSansBold;
+    color: #343434;
+    text-transform: capitalize
+}
+
+@media only screen and (max-width:1080px) {
+
+    .topInfo .infoBox label,
+    .topInfo .infoBox span {
+        font-size: 12px;
+        line-height: 14px
+    }
+}
+
+.topInfo .infoBox label {
+    margin-right: 8px
+}
+
+.infoText {
+    font-family: OpenSansBold;
+    font-size: 13px;
+    line-height: 18px;
+    margin-bottom: 15px;
+    color: #343434;
+    text-align: left
+}
+
+.op-description {
+    position: relative;
+    max-width: 49%;
+    display: -ms-flexbox;
+    display: flex
+}
+
+.op-description .inputField {
+    margin-right: 15px
+}
+
+.op-description .inputField input {
+    margin-bottom: 0
+}
+
+.op-description .inputField .errorMsg {
+    bottom: -16px
+}
+
+.op-description .btnWrap {
+    padding: 0
+}
+
+.op-description .btnAddDescription {
+    padding: 14px 10px;
+    font-family: OpenSansMedium;
+    font-size: 14px;
+    line-height: 16px;
+    margin-left: 0;
+    position: relative;
+    top: 25px;
+    height: 46px
+}
+
+.op-description ul {
+    list-style: none;
+    margin: 0 0 10px;
+    padding: 0;
+    box-sizing: border-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap
+}
+
+.op-description ul li {
+    list-style: none;
+    border-left: 1px solid #f0f2f4;
+    border-bottom: 1px solid #f0f2f4;
+    padding: 8px 10px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 13px;
+    line-height: 16px;
+    font-family: OpenSansRegular
+}
+
+.op-description ul li.hidden {
+    display: none
+}
+
+.op-description ul li:nth-child(even) {
+    background-color: #fbfcfe
+}
+
+.op-description ul li:nth-child(odd) {
+    background-color: #fff
+}
+
+.op-description ul li:last-of-type {
+    border-right: 1px solid #f0f2f4
+}
+
+.inputField {
+    position: relative;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    display: -ms-flexbox;
+    display: flex;
+    margin-bottom: 20px;
+    width: 100%
+}
+
+@media only screen and (max-width:1080px) {
+    .inputField {
+        margin-bottom: 15px
+    }
+}
+
+.inputField label {
+    font-family: OpenSansMedium;
+    font-size: 13px;
+    line-height: 16px;
+    color: #20102b;
+    text-align: left;
+    margin-bottom: 5px;
+    display: block
+}
+
+.inputField label sup {
+    color: #ea3838;
+    padding-left: 2px;
+    position: relative;
+    top: 1px;
+    line-height: 0
+}
+
+.inputField input,
+.inputField select,
+.inputField textarea {
+    padding: 11px 16px;
+    background: #fff;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+    outline: 0;
+    font-size: 14px;
+    line-height: 24px;
+    font-family: OpenSansMedium;
+    border-radius: 8px;
+    /* margin-bottom: 5px; */
+    width: 100%;
+    height: 48px
+}
+
+@media only screen and (max-width:1080px) {
+
+    .inputField input,
+    .inputField select,
+    .inputField textarea {
+        padding: 8px 11px;
+        font-size: 13px;
+        line-height: 20px;
+        border-radius: 5px;
+        height: 38px
+    }
+}
+
+.inputField textarea {
+    height: 70px;
+    resize: vertical
+}
+
+.inputField input[type=text]:disabled {
+    background: #e5e5e5
+}
+
+.inputField select {
+    font-family: OpenSansRegular;
+    position: relative;
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url(../images/downArrow.png);
+    background-position: top 18px right 15px;
+    background-repeat: no-repeat;
+    background-size: 16px
+}
+
+@media only screen and (max-width:1080px) {
+    .inputField select {
+        background-position: top 15px right 12px;
+        background-size: 12px
+    }
+}
+
+.inputField select:after {
+    display: block;
+    height: 10px;
+    width: 20px;
+    content: "\e908";
+    font-family: icomoon !important;
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    font-size: 20px;
+    line-height: 10px;
+    color: #ff8933;
+    font-weight: 700
+}
+
+.inputField select.disabled {
+    background-color: #e5e5e5
+}
+
+.inputField .errorMsg {
+    font-size: 12px;
+    line-height: 14px;
+    color: #de4343;
+    text-align: left;
+    font-family: OpenSansMedium;
+    position: absolute;
+    bottom: -13px;
+    left: 0;
+    display: none
+}
+
+.inputField .switch-toggle {
+    margin: 5px 0;
+    background-color: #d7d7d7;
+    padding: 6px 7px 7px;
+    border-radius: 30px;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    width: 138px
+}
+
+@media only screen and (max-width:1080px) {
+    .inputField .switch-toggle {
+        width: 110px;
+        margin: 0
+    }
+}
+
+.inputField .switch-toggle.status {
+    width: 360px
+}
+
+.inputField .switch-toggle.failureType {
+    width: 222px
+}
+
+@media only screen and (max-width:1080px) {
+    .inputField .switch-toggle.failureType {
+        width: 180px
+    }
+}
+
+.inputField .switch-toggle input[type=radio] {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none
+}
+
+.inputField .switch-toggle input[type=radio]+label {
+    background-color: none;
+    font-size: 14px;
+    line-height: 14px;
+    font-family: OpenSansMedium;
+    color: #666;
+    padding: 7px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    transition: all .4s ease;
+    margin: 0
+}
+
+@media only screen and (max-width:1080px) {
+    .inputField .switch-toggle input[type=radio]+label {
+        padding: 5px 14px;
+        font-size: 12px
+    }
+}
+
+.inputField .switch-toggle input[type=radio]:checked+label {
+    background-color: #ff8933;
+    color: #fff;
+    font-size: 14px;
+    line-height: 14px;
+    font-family: OpenSansMedium
+}
+
+@media only screen and (max-width:1080px) {
+    .inputField .switch-toggle input[type=radio]:checked+label {
+        font-size: 12px
+    }
+}
+
+.passDeboarding,
+.serAffected {
+    /* display: none */
+}
+
+.failureInfoWrap.formInline .col2.faultText,
+.failureInfoWrap.formInline .col2.objText {
+    display: none
+}
+
+.failureInfoWrap .btnWrap {
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%
+}
+
+.formWrap .btnWrap {
+    padding: 0
+}
+
+.formInline,
+.hardwareType,
+.jointInsp,
+.passDeboarding,
+.ptWRequired,
+.serAffected {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    gap: 0 15px;
+    grid-gap: 0 15px
+}
+
+.formInline .col1,
+.hardwareType .col1,
+.jointInsp .col1,
+.passDeboarding .col1,
+.ptWRequired .col1,
+.serAffected .col1 {
+     width: 100%; /*new Added */
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-align: center;
+    align-items: center
+}
+
+.formInline .col2,
+.hardwareType .col2,
+.jointInsp .col2,
+.passDeboarding .col2,
+.ptWRequired .col2,
+.serAffected .col2 {
+    width: 49%;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-align: center;
+    align-items: center
+}
+
+@media only screen and (max-width:1080px) {
+
+    .formInline .col2,
+    .hardwareType .col2,
+    .jointInsp .col2,
+    .passDeboarding .col2,
+    .ptWRequired .col2,
+    .serAffected .col2 {
+        width: 100%
+    }
+}
+
+.hardwareType,
+.hwTypeRadio,
+.jointInsp,
+.passDeboarding,
+.ptWRequired,
+.serAffected {
+    width: 100%;
+    /* display: none */
+}
+
+.op-list {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px
+}
+
+.op-list h3 {
+    font-size: 13px;
+    line-height: 15px;
+    color: #343434;
+    display: block;
+    font-family: OpenSansMedium
+}
+
+.op-list .btnViewAll {
+    font-size: 13px;
+    line-height: 15px;
+    color: #ff8933;
+    display: block;
+    font-family: OpenSansBold;
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer
+}
+
+.op-list ul {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0
+}
+
+.op-list li {
+    list-style: none;
+    padding: 10px 15px;
+    text-align: left;
+    border: 1px solid #f0f2f4;
+    box-sizing: border-box;
+    display: none
+}
+
+@media only screen and (max-width:1080px) {
+    .op-list li {
+        padding: 8px 10px
+    }
+}
+
+.op-list li:nth-child(odd) {
+    background: #fff
+}
+
+.op-list li:nth-child(even) {
+    background: #fbfcfe
+}
+
+.op-list label {
+    padding: 0 0 8px;
+    font-size: 14px;
+    line-height: 16px;
+    color: #343434;
+    display: block;
+    font-family: OpenSansRegular;
+    opacity: .9
+}
+
+@media only screen and (max-width:1080px) {
+    .op-list label {
+        padding-bottom: 5px;
+        font-size: 12px;
+        line-height: 14px
+    }
+}
+
+.op-list .info {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -ms-flex-pack: justify;
+    justify-content: space-between
+}
+
+.op-list .addedBy,
+.op-list .dateTime {
+    color: #343434;
+    font-size: 13px;
+    font-family: OpenSansRegular;
+    opacity: .7
+}
+
+@media only screen and (max-width:1080px) {
+
+    .op-list .addedBy,
+    .op-list .dateTime {
+        font-size: 12px;
+        line-height: 14px
+    }
+}
+
+.btnBlue {
+    border: 0;
+    outline: 0;
+    /* padding: 8px 10px; */
+    padding:11px 10px;
+    text-align: center;
+    font-family: OpenSansBold;
+    color: #fff;
+    background: #448de1;
+    border-radius: 5px;
+    transition: all .3s ease;
+    font-size: 14px;
+    /* line-height: 16px; */
+    line-height: 14px;
+    /* min-width: 90px; */
+    min-width: 130px;
+    cursor: pointer
+}
+
+.btnBlue:hover {
+    background: #004ca3
+}
+
+.btnBlue.btnAddRCA2 {
+    min-width: 115px
+}
+
+.tbl-notification {
+    position: relative;
+    max-width: 50%;
+    width: 100%;
+    margin: 15px 0
+}
+
+@media only screen and (max-width:1080px) {
+    .tbl-notification {
+        max-width: 100%;
+        overflow-x: auto
+    }
+}
+
+.tbl-notification table {
+    width: 100%;
+    border-right: 1px solid #f0f2f4;
+    border-bottom: 1px solid #f0f2f4
+}
+
+@media only screen and (max-width:1080px) {
+    .tbl-notification table {
+        width: 700px
+    }
+}
+
+.tbl-notification tr:nth-child(odd) {
+    background: #fff
+}
+
+.tbl-notification tr:nth-child(even) {
+    background: #fbfcfe
+}
+
+.tbl-notification td,
+.tbl-notification th {
+    padding: 10px 15px;
+    text-align: left;
+    border-top: 1px solid #f0f2f4;
+    border-left: 1px solid #f0f2f4;
+    font-size: 13px;
+    line-height: 16px
+}
+
+.tbl-notification th {
+    font-family: OpenSansSemiBold;
+    color: #121c2b;
+    background-color: #fff2e9
+}
+
+.tbl-notification td {
+    font-family: OpenSansRegular;
+    color: #343434
+}
+
+.tbl-notification .inputField {
+    margin: 0;
+    max-width: 220px
+}
+
+.tbl-notification .inputField input,
+.tbl-notification .inputField select {
+    margin: 0;
+    height: 34px;
+    padding: 5px 10px;
+    font-size: 13px;
+    line-height: 13px
+}
+
+.tbl-notification .inputField select {
+    background-position: top 12px right 12px;
+    background-size: 12px
+}
+
+@media only screen and (max-width:1080px) {
+    .tbl-notification.tblMaterials table {
+        width: 600px
+    }
+}
+
+.popupMain {
+    /* z-index: 10; */
+    z-index:15;
+    /* display: none; */
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* max-width: 600px; */
+    max-width: 1200px;
+    width: 100%;
+    position: fixed;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .1);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 50%;
+    padding: 30px
+}
+
+@media only screen and (max-width:1080px) {
+    .popupMain {
+        width: 96%;
+        padding: 15px
+    }
+}
+
+.popupMain.show {
+    display: -ms-flexbox;
+    display: flex
+}
+
+.popup_breakDown,
+.popup_rootCause {
+    -ms-flex-direction: column;
+    flex-direction: column
+}
+
+.popup_breakDown .js-poupClose,
+.popup_rootCause .js-poupClose {
+    position: absolute;
+    right: 20px;
+    top: 19px;
+    font-size: 28px;
+    line-height: 28px;
+    font-weight: 400;
+    opacity: .5;
+    color: #343434;
+    transition: all .4s ease-in-out;
+    cursor: pointer
+}
+
+.popup_breakDown .js-poupClose:hover,
+.popup_rootCause .js-poupClose:hover {
+    opacity: 1
+}
+
+.popup_breakDown h2,
+.popup_rootCause h2 {
+    font-family: OpenSansSemiBold;
+    color: #343434;
+    text-align: left;
+    font-size: 13px;
+    padding-right: 30px
+}
+
+.popup_breakDown .tbl-notification,
+.popup_rootCause .tbl-notification {
+    max-width: 100%;
+    margin: 10px 0 0
+}
+
+.popup_breakDown .btnWrap,
+.popup_rootCause .btnWrap {
+    padding: 10px 0
+}
+
+.popup_rootCause .tbl-notification td,
+.popup_rootCause .tbl-notification th {
+    width: 50%
+}
+
+.popup_breakDown {
+    max-width: 700px
+}
+
+.popup_breakDown h2 {
+    margin-top: 20px;
+    padding-right: 30px
+}
+
+@media only screen and (max-width:1080px) {
+    .popup_breakDown h2 {
+        margin-top: 14px
+    }
+}
+
+.sicChekListWrap .btnWrap {
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%
+}
+
+.tabWrap {
+    position: relative;
+    margin-top: 20px;
+    border: 1px solid #042556;
+    border-radius: 8px;
+}
+
+.tabWrap .tabs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%
+}
+
+.tabWrap .tabs .tab {
+    list-style: none;
+    border: none;
+    background: #fff;
+    /* color: #ff8933; */
+    /* color:#fff; */
+    color: #000000;
+    margin: 0;
+    /* padding: 10px 20px; */
+    padding: 10px 10px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 13px;
+    line-height: 16px;
+    font-family: OpenSansMedium;
+    /* border: 1px solid #ff8933; */
+    border: 1px solid #042556;
+    text-align: center
+}
+
+.tabWrap .tabs .tab:first-of-type {
+    border-radius: 6px 0 0 0
+}
+
+.tabWrap .tabs .tab:last-of-type {
+    border-radius: 0 6px 0 0
+}
+
+.tabWrap .tabs .tab.active {
+    color: #fff;
+    /* background-color: #ff8933 */
+    background-color: #042556;
+}
+
+.tabWrap .tabContent {
+    margin: 0;
+    padding: 15px 20px 5px;
+    display: none;
+    border: 1px solid #ff8933;
+    border-top: 0;
+    border-radius: 0 0 6px 6px
+}
+
+.tabWrap .tabContent:first-of-type {
+    display: block
+}
+
+.pagination {
+    position: relative
+}
+
+.pagination ul {
+    display: -ms-flexbox;
+    display: flex;
+    position: relative;
+    list-style: none;
+    -ms-flex-pack: start;
+    justify-content: start
+}
+
+.pagination ul li {
+    display: block;
+    margin: 0 3px
+}
+
+.pagination ul li:first-of-type a span {
+    position: absolute;
+    top: 5px;
+    left: 7px;
+    -ms-transform: rotate(180deg);
+    transform: rotate(180deg)
+}
+
+.pagination ul li:last-of-type a span {
+    position: relative;
+    top: 2px
+}
+
+.pagination ul li a {
+    display: block;
+    padding: 0;
+    text-align: center;
+    background: #fff;
+    font-size: 12px;
+    line-height: 20px;
+    width: 22px;
+    height: 22px;
+    border: 1px solid #ff8933;
+    outline: 0;
+    transition: all .4s ease;
+    text-decoration: none;
+    color: #ff8933
+}
+
+.pagination ul li a.active,
+.pagination ul li a:hover {
+    background: #ff8933;
+    color: #fff
+}
+
+.pagination ul li a.disabled {
+    pointer-events: none;
+    border: 1px solid #b1b1b1;
+    color: #343434;
+    background: #b1b1b1
+}

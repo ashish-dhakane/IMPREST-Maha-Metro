@@ -1,0 +1,159 @@
+body,
+html {
+  font-family: Poppins, sans-serif;
+}
+.announcementWrap {
+  /* padding: 25px; */
+  /* width: calc(33.33% - 15px); */
+  width: calc(50% - 15px);
+  position: relative;
+  border-radius: 10px;
+  /* background: #00a64d url(../images/hr_dashboard/announcment_icon.svg) no-repeat
+    left bottom; */
+  background:url(../images/hr_dashboard/announcment_icon.svg) no-repeat left bottom;
+  box-shadow: 10px 10px 30px 0 rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.announcementWrap h2 {
+  position: relative;
+  color: #fff;
+  /* font-family: Poppins; */
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.announcementWrap .js-announcementSlider {
+  margin: auto;
+  z-index: 0;
+}
+.announcementWrap .items {
+  position: relative;
+  text-align: left;
+  width: 100%;
+  margin: auto;
+}
+.announcementWrap .imgWrap {
+  margin: auto;
+  /* height: 359px; */
+  height: 394px;
+  /* height: 100px; */
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  /* border-radius: 10px; */
+  /* margin-bottom: 10px; */
+  display: flex;
+  align-items: center;
+}
+.announcementWrap .imgWrap img {
+  width: 100%;
+  /* height:360px !important; */
+  height:392px !important;
+  border-radius:10px !important;
+}
+.announcementWrap .description {
+  color: #fff;
+  /* font-family: Poppins; */
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 300;
+  line-height: normal;
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+}
+.announcementWrap .date {
+  color: #efecec;
+  /* font-family: Poppins; */
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  text-transform: capitalize;
+  text-align: left;
+  display: inline-block;
+}
+.announcementWrap .owl-dots {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+}
+.announcementWrap .owl-carousel button.owl-dot {
+  height: 8px;
+  width: 8px;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  margin-right: 4px;
+  transition: all 0.4s ease;
+}
+.announcementWrap .owl-carousel button.owl-dot.active {
+  background-color: #fff;
+  width: 40px;
+  border-radius: 30px;
+}
+.btnAllAnnouncement {
+  color: #fff;
+  /* font-family: Poppins; */
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-transform: capitalize;
+  display: inline-block;
+  margin: 30px 0 0;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  padding: 10px 15px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+.btnAllAnnouncement:hover {
+  background: #fff;
+  color: #00a64d;
+}
+@media screen and (max-width: 1400px) {
+  .announcementWrap {
+    /* min-width: 300px; */
+    width: calc(50% - 15px);
+  }
+}
+@media screen and (max-width: 1080px) {
+  .announcementWrap {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .announcementWrap {
+    padding: 15px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.05);
+  }
+  .announcementWrap h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .announcementWrap .imgWrap {
+    /* height: auto;
+    max-height: 100px; */
+    height: 350px;
+  }
+  .announcementWrap .owl-dots {
+    margin: 0;
+    right: 0;
+    left: 0;
+    bottom: -15px;
+  }
+  .btnAllAnnouncement {
+    font-size: 11px;
+    padding: 8px 15px;
+    margin: 35px 0 0;
+  }
+}

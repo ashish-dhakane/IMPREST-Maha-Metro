@@ -1,0 +1,202 @@
+.holidayListWrap {
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  height: 400px;
+  padding: 20px;
+  /* width: calc(30% - 10px); */
+  width: calc(25% - 10px);
+}
+.holidayListWrap .head {
+  position: relative;
+  margin-bottom: 10px;
+}
+.holidayListWrap .head h2 {
+  font-size: 20px;
+  line-height: 20px;
+  color: #000;
+  text-align: left;
+  font-weight: 500;
+  padding-right: 50px;
+}
+.holidayListWrap .head .viewAllList {
+  color: #ff8933;
+  position: absolute;
+  right: 0;
+  top: 2px;
+  font-size: 12px !important;
+  line-height: 16px;
+  text-decoration: underline;
+  font-weight: 500;
+}
+.listContentWrap {
+  position: relative;
+  overflow-y: scroll;
+  height: calc(100% - 30px);
+  padding-right: 10px;
+}
+.listContentWrap::-webkit-scrollbar {
+  width: 2px;
+}
+.listContentWrap::-webkit-scrollbar-track {
+  background: #d9d9d9;
+}
+.listContentWrap::-webkit-scrollbar-thumb {
+  background-color: #ff8933;
+  outline: 1px solid #ff8933;
+}
+.listContentWrap .monthList {
+  position: relative;
+  margin-bottom: 20px;
+}
+.listContentWrap .monthList:last-of-type {
+  margin-bottom: 0;
+}
+.listContentWrap .monthList h3 {
+  position: relative;
+  text-align: left;
+  color: #000;
+  font-size: 15px;
+  line-height: 17px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+.listContentWrap .list {
+  margin-bottom: 10px;
+  border-radius: 6px;
+  background: #fff;
+  padding: 14px 15px;
+  position: relative;
+}
+.listContentWrap .name {
+  font-size: 14px;
+  line-height: 16px;
+  width: 60%;
+  display: block;
+  position: relative;
+}
+.listContentWrap .day {
+  color: #656565;
+  font-size: 12px;
+  display: block;
+  position: absolute;
+  /* top: 6px; */
+  top: 15px;
+  right: 15px;
+}
+.listContentWrap .date {
+  position: absolute;
+  font-size: 13px;
+  line-height: 15px;
+  top: 23px;
+  right: 15px;
+}
+/*  li:nth-child(odd) */
+.listContentWrap .list:nth-child(odd) {
+  background: #ffd8d8;
+}
+.listContentWrap .list:nth-child(even) {
+  background: #bdfccf;
+}
+/* .listContentWrap .list:first-of-type {
+  background: #bdd0fc;
+}
+.listContentWrap .list:nth-child(2) {
+  background: #ffd8d8;
+}
+.listContentWrap .list:nth-child(3) {
+  background: #bdfccf;
+}
+.listContentWrap .list:nth-child(4) {
+  background: #fce3bd;
+}
+.listContentWrap .list:nth-child(5) {
+  background: #ece8ff;
+} */
+/* .listContentWrap .list:first-of-type .date,
+.listContentWrap .list:first-of-type .name {
+  color: #2700c6;
+} */
+/*  */
+.listContentWrap .list:nth-child(odd) .date,
+.listContentWrap .list:nth-child(odd) .name {
+  color: #c90000;
+}
+/* .listContentWrap .list:nth-child(2) .date,
+.listContentWrap .list:nth-child(2) .name {
+  color: #c90000;
+} */
+.listContentWrap .list:nth-child(even) .date,
+.listContentWrap .list:nth-child(even) .name {
+  color: #238700;
+}
+/* .listContentWrap .list:nth-child(3) .date,
+.listContentWrap .list:nth-child(3) .name {
+  color: #238700;
+}
+.listContentWrap .list:nth-child(4) .date,
+.listContentWrap .list:nth-child(4) .name {
+  color: #c18000;
+}
+.listContentWrap .list:nth-child(5) .date,
+.listContentWrap .list:nth-child(5) .name {
+  color: #2700c6;
+} */
+.legendsHoliday{
+  /* height: 13px;
+  width: 25px;
+  margin-bottom: 0px; */
+  height: 12px;
+  width: 10px;
+  border-radius: 50%;
+  margin-top: 4px;
+}
+
+@media screen and (max-width: 1400px) {
+  .holidayListWrap {
+    min-width: 320px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  .holidayListWrap {
+    width: calc(65% - 10px);
+  }
+}
+@media screen and (max-width: 991px) {
+  .holidayListWrap {
+    width: calc(50% - 10px);
+  }
+}
+@media screen and (max-width: 767px) {
+  .holidayListWrap {
+    width: 100%;
+    padding: 15px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+  }
+  .holidayListWrap .head h2 {
+    font-size: 16px;
+    line-height: 18px;
+  }
+  .listContentWrap .monthList {
+    margin-bottom: 15px;
+  }
+  .listContentWrap .monthList h3 {
+    font-size: 14px;
+    line-height: 16px;
+  }
+  .listContentWrap .list {
+    border-radius: 4px;
+    padding: 12px 10px;
+  }
+  .listContentWrap .day {
+    font-weight: 300;
+    font-size: 12px;
+  }
+  .listContentWrap .date {
+    top: 20px;
+  }
+  .listContentWrap::-webkit-scrollbar {
+    width: 1px;
+  }
+}

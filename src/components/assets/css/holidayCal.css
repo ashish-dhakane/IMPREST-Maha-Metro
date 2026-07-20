@@ -1,0 +1,199 @@
+.holidayCalWrap {
+  border-radius: 10px !important;
+  background: #fff !important;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1) !important;
+  height: 400px !important;
+  padding: 20px !important;
+  /* width: calc(350px - 10px) !important; */
+  width: calc(25% - 10px) !important;
+}
+.holidayCalWrap .head {
+  position: relative !important;
+  margin-bottom: 10px !important;
+}
+.holidayCalWrap .head h2 {
+  font-size: 20px !important;
+  line-height: 20px !important;
+  color: #000 !important;
+  text-align: left !important;
+  font-weight: 500 !important;
+  padding-right: 50px !important;
+}
+.holidayCalWrap .head .viewAll {
+  color: #ff8933 !important;
+  position: absolute !important;
+  right: 0 !important;
+  top: 2px !important;
+  font-size: 12px !important;
+  line-height: 16px !important;
+  text-decoration: underline !important;
+  font-weight: 500 !important;
+}
+.holidayCalWrap .dayContainer,
+.holidayCalWrap .flatpickr-calendar.inline,
+.holidayCalWrap .flatpickr-days,
+.holidayCalWrap .flatpickr-innerContainer,
+.holidayCalWrap .flatpickr-rContainer {
+  width: 100% !important;
+}
+.holidayCalWrap .flatpickr-current-month .flatpickr-monthDropdown-months,
+.holidayCalWrap .flatpickr-current-month input.cur-year,
+.holidayCalWrap .flatpickr-current-month span.cur-month {
+  color: #000 !important;
+  /* font-family: Poppins !important; */
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: normal !important;
+}
+.holidayCalWrap .flatpickr-calendar {
+  box-shadow: none !important;
+  background: 0 0 !important;
+}
+.holidayCalWrap .dayContainer,
+.holidayCalWrap .flatpickr-day {
+  min-width: auto !important;
+  max-width: inherit !important;
+}
+.holidayCalWrap .flatpickr-day {
+  /* height: auto !important; */
+  color: #000 !important;
+  text-align: center !important;
+  /* font-family: Poppins !important; */
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+.holidayCalWrap .flatpickr-day.nextMonthDay,
+.holidayCalWrap .flatpickr-day.prevMonthDay {
+  color: rgba(0, 0, 0, 0.25) !important;
+  pointer-events: none !important;
+}
+.holidayCalWrap .flatpickr-months .flatpickr-prev-month, .holidayCalWrap .flatpickr-months .flatpickr-next-month{
+    fill:#000 !important;
+}
+.holidayCalWrap span.flatpickr-weekday {
+  /* color: rgba(0, 0, 0, 0.4) !important; */
+  color: rgb(153 136 235) !important;
+  text-align: center !important;
+  /* font-family: Poppins !important; */
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  text-transform: uppercase !important;
+  background: #ffffff !important;
+}
+.holidayCalWrap .flatpickr-weekdays,.holidayCalWrap .flatpickr-months .flatpickr-month,.holidayCalWrap .flatpickr-current-month .flatpickr-monthDropdown-months {
+    background: #ffffff !important;
+}
+.holidayCalWrap .flatpickr-days,.holidayCalWrap .flatpickr-innerContainer{
+    border:none !important;
+}
+.holidayCalWrap .flatpickr-day.selected,
+.holidayCalWrap .flatpickr-day.selected.prevMonthDay {
+    background: #ff8933 !important;
+    color: #fff !important;
+    border: 0 !important;
+}
+.holidayCalWrap .flatpickr-day.today {
+    /* background: #ff8933 !important; */
+    background: #c6c6c5 !important;
+    color: #fff !important;
+    border: 0 !important;
+  }
+.holidayCalWrap .flatpickr-current-month {
+  text-align: center !important;
+  /* text-align: left !important; */
+  /* left: 0 !important; */
+}
+.holidayCalWrap .flatpickr-current-month{
+    padding: 2.48px 0 0 0 !important;
+}
+.holidayCalWrap .flatpickr-months .flatpickr-next-month.flatpickr-next-month,
+.holidayCalWrap .flatpickr-months .flatpickr-next-month.flatpickr-prev-month,
+.holidayCalWrap .flatpickr-months .flatpickr-prev-month.flatpickr-next-month,
+.holidayCalWrap .flatpickr-months .flatpickr-prev-month.flatpickr-prev-month {
+  display: block !important;
+  /* display:none; */
+  padding:0 !important;
+}
+.holidayCalWrap .numInputWrapper span.arrowDown,
+.holidayCalWrap .numInputWrapper span.arrowUp {
+  display: none !important;
+}
+.holidayCalWrap .flatpickr-current-month input.cur-year {
+  pointer-events: none !important;
+}
+.holidayCalWrap .flatpickr-current-month span.cur-month:hover,
+.holidayCalWrap .numInputWrapper:hover {
+  background: 0 0 !important;
+}
+.customHolidayCalWrap{
+  height: 360px !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1) !important;
+  padding: 20px !important;
+  width: calc(350px - 10px) !important;
+}
+.holidayCalWrap .Approved{
+  background: #01632a;
+  color:#fff !important;
+}
+.holidayCalWrap .Pending{
+  background: rgb(254, 238, 17);
+}
+.holidayCalWrap .officeHoliday{
+  background: #fd7200;
+  color:#fff !important;
+}
+.holidayCalWrap .customBlue{
+  background:#002450;
+}
+.holidayCalWrap .customLightBlue{
+  background: #a8e6f5;
+}
+.flatpickr-day:hover {
+  cursor: pointer;
+  outline: 0;
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+}
+.holidayCalWrap .sunday-day {
+  color: red !important; /* Set the text color to red for Sundays */
+}
+@media screen and (max-width: 1200px) {
+  .holidayCalWrap {
+    width: calc(35% - 10px) !important;
+  }
+}
+@media screen and (max-width: 991px) {
+  .holidayCalWrap {
+    width: calc(50% - 10px) !important;
+  }
+}
+@media screen and (max-width: 767px) {
+  .holidayCalWrap {
+    padding: 15px !important;
+    height: auto !important;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.05) !important;
+    border-radius: 10px !important;
+    width: 100% !important;
+  }
+  .holidayCalWrap .head {
+    margin-bottom: 0 !important;
+  }
+  .holidayCalWrap .head h2 {
+    font-size: 16px !important;
+    line-height: 18px !important;
+  }
+  .holidayCalWrap .flatpickr-current-month .flatpickr-monthDropdown-months,
+  .holidayCalWrap .flatpickr-current-month input.cur-year,
+  .holidayCalWrap .flatpickr-current-month span.cur-month {
+    font-size: 14px !important;
+  }
+  .holidayCalWrap .flatpickr-day {
+    font-size: 13px !important;
+  }
+  .holidayCalWrap span.flatpickr-weekday {
+    font-size: 13px !important;
+  }
+}

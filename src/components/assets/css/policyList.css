@@ -1,0 +1,162 @@
+.policyListWrap {
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  /* height: 400px; */
+  padding: 20px;
+  /* width: calc(50% - 10px); */
+  width: calc(25% - 10px);
+  /* margin-bottom: 40px; */
+}
+.policyListWrap .head {
+  position: relative;
+  margin-bottom: 10px;
+}
+.policyListWrap .head h2 {
+  font-size: 20px;
+  line-height: 20px;
+  color: #000;
+  text-align: left;
+  font-weight: 500;
+  padding-right: 50px;
+}
+.policyListWrap .head .viewAllList {
+  color: #ff8933;
+  position: absolute;
+  right: 0;
+  top: 2px;
+  font-size: 12px !important;
+  line-height: 16px;
+  text-decoration: underline;
+  font-weight: 500;
+}
+.policyListWrap .policyList {
+  position: relative;
+  padding: 15px 10px;
+  align-items: center;
+  display: flex;
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid #f1f1f1;
+}
+.policyListWrap .policyList:last-of-type {
+  border-bottom: 0;
+}
+.policyListWrap .policyList:hover {
+  background: #f1f1f1;
+}
+.policyListWrap a.btnDownload,
+.policyListWrap a.btnView {
+  position: absolute;
+  top: 15px;
+  right: 10px;
+  font-size: 12px;
+  line-height: 14px;
+  text-decoration: underline;
+  color: #666;
+  padding: 0;
+  transition: all 0.3s ease-in-out;
+}
+.policyListWrap a.btnDownload:hover,
+.policyListWrap a.btnView:hover {
+  color: #c18000;
+}
+.policyListWrap a.btnView {
+  /* right: 90px; */ /* made change */
+}
+.policyListWrap h3 {
+  position: relative;
+  text-align: left;
+  color: #000;
+  font-size: 13px;
+  line-height: 15px;
+  /* font-weight: 500; */
+  font-weight: 600;
+  margin-bottom: 0; /* new added */
+  width: 210px;
+}
+.policyListWrap p {
+  position: relative;
+  text-align: left;
+  color: #000;
+  opacity: 0.6;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 300;
+}
+.policyListWrap .listContentWrap {
+  position: relative;
+  overflow-y: scroll;
+  /* height: calc(100% - 30px); */
+  height: 324px;
+  padding-right: 10px;
+}
+.policyListWrap .listContentWrap::-webkit-scrollbar {
+  width: 2px;
+}
+.policyListWrap .listContentWrap::-webkit-scrollbar-track {
+  background: #d9d9d9;
+}
+.policyListWrap .listContentWrap::-webkit-scrollbar-thumb {
+  background-color: #ff8933;
+  outline: 1px solid #ff8933;
+}
+.customPolicyListWrap {
+  width: calc(50% - 10px) !important;
+}
+.customPolicyListWrap h3 {
+  position: relative;
+  text-align: left;
+  color: #000;
+  font-size: 13px;
+  line-height: 15px;
+  /* font-weight: 500; */
+  font-weight: 600;
+  margin-bottom: 0; /* new added */
+  width: 480px !important;
+}
+@media screen and (max-width: 1200px) {
+  .policyListWrap {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .customPolicyListWrap {
+    width: 100% !important;
+  }
+}
+@media screen and (max-width: 767px) {
+  .policyListWrap {
+    padding: 15px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.05);
+  }
+  .policyListWrap .head h2 {
+    font-size: 16px;
+    line-height: 18px;
+  }
+  .policyListWrap .policyList {
+    padding: 10px 0;
+    flex-wrap: wrap;
+    align-items: start;
+    display: flex; /* new added */
+    justify-content: space-between; /* new added */
+  }
+  .policyListWrap h3 {
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: 400;
+    /* flex: 0 0 100%; */ /* made changes */
+    width: 200px !important;
+    /* margin-bottom: 10px; */ /* made changes */
+  }
+  .policyListWrap a.btnDownload,
+  .policyListWrap a.btnView {
+    position: relative;
+    top: 0;
+    right: 0;
+  }
+  .policyListWrap a.btnView {
+    /* margin-right: 10px; */ /* made changes */
+  }
+  .policyListWrap .listContentWrap::-webkit-scrollbar {
+    width: 1px;
+  }
+}

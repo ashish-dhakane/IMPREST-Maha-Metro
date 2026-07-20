@@ -1,0 +1,297 @@
+@font-face {
+    font-family: OpenSansRegular;
+    src: url(../fonts/OpenSans-Regular.eot);
+    src: url(../fonts/OpenSans-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Regular.woff2) format("woff2"), url(../fonts/OpenSans-Regular.woff) format("woff"), url(../fonts/OpenSans-Regular.ttf) format("truetype"), url(../fonts/OpenSans-Regular.svg#OpenSans-Regular) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansSemiBold;
+    src: url(../fonts/OpenSans-SemiBold.eot);
+    src: url(../fonts/OpenSans-SemiBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-SemiBold.woff2) format("woff2"), url(../fonts/OpenSans-SemiBold.woff) format("woff"), url(../fonts/OpenSans-SemiBold.ttf) format("truetype"), url(../fonts/OpenSans-SemiBold.svg#OpenSans-SemiBold) format("svg");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansMedium;
+    src: url(../fonts/OpenSans-Medium.eot);
+    src: url(../fonts/OpenSans-Medium.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Medium.woff2) format("woff2"), url(../fonts/OpenSans-Medium.woff) format("woff"), url(../fonts/OpenSans-Medium.ttf) format("truetype"), url(../fonts/OpenSans-Medium.svg#OpenSans-Medium) format("svg");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansBold;
+    src: url(../fonts/OpenSans-Bold.eot);
+    src: url(../fonts/OpenSans-Bold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Bold.woff2) format("woff2"), url(../fonts/OpenSans-Bold.woff) format("woff"), url(../fonts/OpenSans-Bold.ttf) format("truetype"), url(../fonts/OpenSans-Bold.svg#OpenSans-Bold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansExtraBold;
+    src: url(../fonts/OpenSans-ExtraBold.eot);
+    src: url(../fonts/OpenSans-ExtraBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-ExtraBold.woff2) format("woff2"), url(../fonts/OpenSans-ExtraBold.woff) format("woff"), url(../fonts/OpenSans-ExtraBold.ttf) format("truetype"), url(../fonts/OpenSans-ExtraBold.svg#OpenSans-ExtraBold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+/* @font-face {
+    font-family: icomoon;
+    src: url(../fonts/icomoon.eot?c2denb);
+    src: url(../fonts/icomoon.eot?c2denb#iefix) format("embedded-opentype"), url(../fonts/icomoon.ttf?c2denb) format("truetype"), url(../fonts/icomoon.woff?c2denb) format("woff"), url(../fonts/icomoon.svg?c2denb#icomoon) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block
+} */
+
+/* [class*=" icon-"],
+[class^=icon-] {
+    font-family: icomoon !important;
+    speak: never;
+    font-style: normal;
+    font-weight: 400;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+.icon-eye-open:before {
+    content: "\e90d"
+}
+
+.icon-eye-closed:before {
+    content: "\e90c"
+}
+
+.icon-bell:before {
+    content: "\e90b"
+}
+
+.icon-analytics:before {
+    content: "\e90e"
+}
+
+.icon-bell2:before {
+    content: "\e90f"
+}
+
+.icon-right-arrow2:before {
+    content: "\e908"
+}
+
+.icon-notification:before {
+    content: "\e905"
+}
+
+.icon-right-arrow:before {
+    content: "\e906"
+}
+
+.icon-joint-inspection:before {
+    content: "\e900"
+}
+
+.icon-maintenance:before {
+    content: "\e901"
+}
+
+.icon-dashboard:before {
+    content: "\e902"
+}
+
+.icon-logout:before {
+    content: "\e903"
+}
+
+.icon-reports:before {
+    content: "\e904"
+}
+
+.icon-setting:before {
+    content: "\e907"
+}
+
+.icon-search:before {
+    content: "\e909"
+}
+
+.icon-collaps:before {
+    content: "\e90a"
+} */
+
+.btn-default {
+    background-color: #ff8933;
+    background-position: center;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 13px;
+    font-family: OpenSansMedium;
+    outline: 0;
+    padding: 8px 15px;
+    transition: background .8s;
+    border-radius: 5px
+}
+
+.btn-default:active {
+    background-size: 100%;
+    transition: background 0s
+}
+
+.btn-green {
+    background: #2a8158
+}
+
+.btn-green:hover {
+    background: #246e4b radial-gradient(circle, transparent 1%, #246e4b 1%) center/15000%
+}
+
+.btn-green:active {
+    background-color: #113424
+}
+
+.btn-red {
+    background: #de4343
+}
+
+.btn-red:hover {
+    background: #ca2424 radial-gradient(circle, transparent 1%, #ca2424 5%) center/15000%
+}
+
+.btn-red:active {
+    background-color: #9f1c1c
+}
+
+.btn-blue {
+    background: #448de1
+}
+
+.btn-blue:hover {
+    background: #2173d1 radial-gradient(circle, transparent 1%, #2173d1 5%) center/15000%
+}
+
+.btn-blue:active {
+    background-color: #1a5ba5
+}
+
+.btnWrap {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 20px 0
+}
+
+.btn-primary {
+    background: #ff8933;
+    background-position: center;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 14px;
+    font-family: OpenSansBold;
+    outline: 0;
+    padding: 11px 10px;
+    min-width: 130px;
+    transition: background .8s;
+    border-radius: 5px
+}
+
+.btn-primary:hover {
+    background: #ff7a1a radial-gradient(circle, transparent 1%, #ff7a1a 1%) center/15000%
+}
+
+.btn-primary:active {
+    background-color: #ff6c00;
+    background-size: 100%;
+    transition: background 0s
+}
+
+.btn-gray {
+    background: #565656;
+    background-position: center;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 14px;
+    font-family: OpenSansBold;
+    outline: 0;
+    padding: 11px 10px;
+    min-width: 130px;
+    transition: background .8s;
+    border-radius: 5px
+}
+
+.btn-gray:hover {
+    background: #494949 radial-gradient(circle, transparent 1%, #494949 1%) center/15000%
+}
+
+.btn-gray:active {
+    background-color: #3d3d3d;
+    background-size: 100%;
+    transition: background 0s;
+}
+.btnOutline.yes-color {
+    background-color: #009e00;
+    color: #ffffff;
+    border: 1px solid #009e00;
+}
+  
+.btnOutline.no-color {
+    background-color: #36b5f5; /* Yellow for "no" status */
+    color: #ffffff;
+    border: 1px solid #36b5f5;
+}
+.btnBlueOutline{
+    border: 0;
+    outline: 0;
+    padding: 3px 3px;
+    text-align: center;
+    font-family: OpenSansMedium;
+    color: #fff;
+    background: #448de1;
+    border-radius: 5px;
+    transition: all .3s ease;
+    font-size: 12px;
+    line-height: 16px;
+    min-width: 63px;
+    margin: 3px;
+    cursor: pointer;
+}
+.btnBlueOutline:hover {
+    color: #fff;
+    background: #012e61;
+}
+@media screen and (max-width: 1200px) {
+    .btnBlueOutline, .btn-gray, .btn-primary{
+        min-width:auto !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .btnBlueOutline, .btn-gray, .btn-primary{
+        min-width:auto !important;
+    }
+}
+@keyframes fadein {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}

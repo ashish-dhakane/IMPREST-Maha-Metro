@@ -1,0 +1,419 @@
+@font-face {
+  font-family: OpenSansRegular;
+  src: url(../fonts/OpenSans-Regular.eot);
+  src: url(../fonts/OpenSans-Regular.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-Regular.woff2) format("woff2"),
+    url(../fonts/OpenSans-Regular.woff) format("woff"),
+    url(../fonts/OpenSans-Regular.ttf) format("truetype"),
+    url(../fonts/OpenSans-Regular.svg#OpenSans-Regular) format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansSemiBold;
+  src: url(../fonts/OpenSans-SemiBold.eot);
+  src: url(../fonts/OpenSans-SemiBold.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-SemiBold.woff2) format("woff2"),
+    url(../fonts/OpenSans-SemiBold.woff) format("woff"),
+    url(../fonts/OpenSans-SemiBold.ttf) format("truetype"),
+    url(../fonts/OpenSans-SemiBold.svg#OpenSans-SemiBold) format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansMedium;
+  src: url(../fonts/OpenSans-Medium.eot);
+  src: url(../fonts/OpenSans-Medium.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-Medium.woff2) format("woff2"),
+    url(../fonts/OpenSans-Medium.woff) format("woff"),
+    url(../fonts/OpenSans-Medium.ttf) format("truetype"),
+    url(../fonts/OpenSans-Medium.svg#OpenSans-Medium) format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansBold;
+  src: url(../fonts/OpenSans-Bold.eot);
+  src: url(../fonts/OpenSans-Bold.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-Bold.woff2) format("woff2"),
+    url(../fonts/OpenSans-Bold.woff) format("woff"),
+    url(../fonts/OpenSans-Bold.ttf) format("truetype"),
+    url(../fonts/OpenSans-Bold.svg#OpenSans-Bold) format("svg");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: OpenSansExtraBold;
+  src: url(../fonts/OpenSans-ExtraBold.eot);
+  src: url(../fonts/OpenSans-ExtraBold.eot?#iefix) format("embedded-opentype"),
+    url(../fonts/OpenSans-ExtraBold.woff2) format("woff2"),
+    url(../fonts/OpenSans-ExtraBold.woff) format("woff"),
+    url(../fonts/OpenSans-ExtraBold.ttf) format("truetype"),
+    url(../fonts/OpenSans-ExtraBold.svg#OpenSans-ExtraBold) format("svg");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* @font-face {
+  font-family: icomoon;
+  src: url(../fonts/icomoon.eot?c2denb);
+  src: url(../fonts/icomoon.eot?c2denb#iefix) format("embedded-opentype"),
+    url(../fonts/icomoon.ttf?c2denb) format("truetype"),
+    url(../fonts/icomoon.woff?c2denb) format("woff"),
+    url(../fonts/icomoon.svg?c2denb#icomoon) format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+[class*=" icon-"],
+[class^="icon-"] {
+  font-family: icomoon !important;
+  speak: never;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.icon-eye-open:before {
+  content: "\e90d";
+}
+.icon-eye-closed:before {
+  content: "\e90c";
+}
+.icon-bell:before {
+  content: "\e90b";
+}
+.icon-analytics:before {
+  content: "\e90e";
+}
+.icon-bell2:before {
+  content: "\e90f";
+}
+.icon-right-arrow2:before {
+  content: "\e908";
+}
+.icon-notification:before {
+  content: "\e905";
+}
+.icon-right-arrow:before {
+  content: "\e906";
+}
+.icon-joint-inspection:before {
+  content: "\e900";
+}
+.icon-maintenance:before {
+  content: "\e901";
+}
+.icon-dashboard:before {
+  content: "\e902";
+}
+.icon-logout:before {
+  content: "\e903";
+}
+.icon-reports:before {
+  content: "\e904";
+}
+.icon-setting:before {
+  content: "\e907";
+}
+.icon-search:before {
+  content: "\e909";
+}
+.icon-collaps:before {
+  content: "\e90a";
+} */
+.chkWrap {
+  position: relative;
+}
+.control {
+  display: inline-block;
+  position: relative;
+  padding-left: 0;
+  margin-bottom: 0;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 20px;
+  font-family: OpenSansMedium;
+  min-width: 20px;
+  min-height: 20px;
+}
+.control input {
+  position: absolute;
+  z-index: -1;
+  opacity: 0;
+}
+.contIndicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 20px;
+  width: 20px;
+  background: #fff;
+  border-radius: 4px;
+  border: 1px solid #72767c;
+}
+.radioButton .contIndicator {
+  border-radius: 50%;
+}
+.control input:focus ~ .contIndicator,
+.control:hover input ~ .contIndicator {
+  background: #fff;
+  border: 1px solid #72767c;
+}
+.control input:checked ~ .contIndicator {
+  background: #ff8933;
+  transition: all 0.3s ease;
+  box-shadow: 1px 1px 9px rgba(0, 0, 0, 0.13);
+  border: 1px solid #ff8933;
+}
+.control input:checked:focus ~ .contIndicator,
+.control:hover input:not([disabled]):checked ~ .contIndicator {
+  background: #ff7c1e;
+}
+.control input:disabled ~ .contIndicator {
+  background: #e6e6e6;
+  opacity: 0.6;
+  pointer-events: none;
+}
+.contIndicator:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+.control input:checked ~ .contIndicator:after {
+  display: block;
+}
+.checkBox .contIndicator:after {
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 11px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+.checkBox input:disabled ~ .contIndicator:after {
+  border-color: #7b7b7b;
+}
+.radioButton .contIndicator:after {
+  left: 7px;
+  top: 7px;
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: #fff;
+}
+.radioButton input:disabled ~ .contIndicator:after {
+  background: #7b7b7b;
+}
+.loginpage {
+  background: url(../images/loginBg.jpg) center no-repeat;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+  align-items: center;
+  height: 100vh;
+  font-family: OpenSansRegular;
+  font-size: 16px;
+  background-size: cover;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+.loginpage .login-banner-mobile {
+  display: none;
+}
+.loginpage .login-form {
+  width: 450px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.97);
+  padding: 40px 40px 30px;
+  border: 1px solid #d5d6dd;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+.loginpage .login-form .logo {
+  margin-bottom: 15px;
+}
+.loginpage .login-form .login-row {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  text-align: left;
+  color: #242731;
+  margin-bottom: 25px;
+  position: relative;
+}
+.loginpage .login-form .login-row > label {
+  -ms-flex: 0 0 100%;
+  flex: 0 0 100%;
+  padding-bottom: 7px;
+  font-size: 14px;
+  line-height: 16px;
+  color: #242731;
+}
+.loginpage .login-form .login-row > input {
+  -ms-flex: 0 0 100%;
+  flex: 0 0 100%;
+  color: #343434;
+  border: 1px solid #bbbeca;
+  height: 50px; /*padding:15px 20px*/
+  padding: 11px 5px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 25px;
+  font-family: OpenSansMedium;
+  outline: 0;
+}
+.loginpage .login-form .login-row > input:focus {
+  outline: 0;
+}
+.loginpage .login-form .login-row input:-ms-input-placeholder {
+  color: #8e929f;
+  opacity: 1;
+}
+.loginpage .login-form .login-row input::placeholder {
+  color: #8e929f;
+  opacity: 1;
+}
+.loginpage .login-form .login-row input:-ms-input-placeholder {
+  color: #8e929f;
+}
+.loginpage .login-form .login-row input::-ms-input-placeholder {
+  color: #8e929f;
+}
+.loginpage .login-form .login-row .pwdshow {
+  position: absolute;
+  font-size: 22px;
+  line-height: 22px;
+  color: rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  right: 15px;
+  top: 38px;
+}
+.loginpage .login-form .login-row .pwdshow:hover {
+  color: #343434;
+}
+.loginpage .login-form .chkWrap label {
+  padding-left: 30px;
+}
+.loginpage .login-form .rem-txt {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  font-size: 14px;
+  line-height: 14px;
+  color: #7a7b7c;
+}
+.loginpage .login-form .frgt-link {
+  color: #ff7a00;
+  text-decoration: none;
+  font-family: OpenSansMedium;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 14px;
+}
+.loginpage .login-form .frgt-link:hover {
+  text-decoration: underline;
+}
+.loginpage .login-form .errorMsg {
+  font-size: 12px;
+  line-height: 14px;
+  color: #de4343;
+  text-align: left;
+  font-family: OpenSansMedium;
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+  display: none;
+}
+.loginpage .btn-primary {
+  display: block;
+  background: #ff8933;
+  background-position: center;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 14px;
+  font-family: OpenSansSemiBold;
+  outline: 0;
+  padding: 18px 10px;
+  min-width: 100%;
+  transition: background 0.8s;
+  border-radius: 5px;
+}
+.loginpage .btn-primary:hover {
+  background: #ff7a1a radial-gradient(circle, transparent 1%, #ff7a1a 1%)
+    center/15000%;
+}
+.loginpage .btn-primary:active {
+  background-color: #ff6c00;
+  background-size: 100%;
+  transition: background 0s;
+}
+.loginpage .copytxt {
+  padding-top: 20px;
+  font-size: 12px;
+  font-family: OpenSansRegular;
+  color: #6b6b6b;
+}
+@media only screen and (max-width: 991px) {
+  .loginpage {
+    background-color: #fff;
+    background-image: none;
+    height: auto;
+  }
+  .loginpage .login-banner-mobile {
+    display: block;
+    height: auto;
+  }
+  .loginpage .login-banner-mobile img {
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+  }
+  .loginpage .login-form {
+    height: 100vh;
+    border-radius: 0;
+    padding: 20px 2px;
+    border: 0;
+    width: 360px;
+  }
+  .loginpage .login-form form#loginForm {
+    padding: 20px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .loginpage {
+    height: auto;
+  }
+}
+@media only screen and (max-width: 576px) {
+  .loginpage .login-form {
+    width: 100%;
+    box-shadow: none;
+  }
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

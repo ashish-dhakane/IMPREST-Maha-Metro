@@ -1,0 +1,226 @@
+.quizWrap {
+  /* border-radius: 10px; */
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  /* height: 400px; */
+  /* height: 288px; */
+  /* padding: 20px; */
+  padding: 10px 10px;
+  /* width: calc(50% - 10px); */
+  width: calc(40% - 10px);
+  /* margin-bottom: 40px; */
+}
+.quizWrap .head {
+  position: relative;
+  margin-bottom: 10px;
+}
+.quizWrap .head h2 {
+  font-size: 20px;
+  line-height: 20px;
+  color: #000;
+  text-align: left;
+  font-weight: 500;
+  padding-right: 50px;
+}
+.quizWrap .head .viewAllQuiz {
+  color: #ff8933;
+  position: absolute;
+  right: 0;
+  top: 2px;
+  font-size: 12px;
+  line-height: 16px;
+  text-decoration: underline;
+  font-weight: 500;
+}
+.quizWrap .quizListWrap {
+  position: relative;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  /* overflow-y: scroll;
+  height: calc(100% - 30px); */
+  padding-right: 10px;
+}
+.quizListWrap::-webkit-scrollbar {
+  width: 2px;
+}
+.quizListWrap::-webkit-scrollbar-track {
+  background: #d9d9d9;
+}
+.quizListWrap::-webkit-scrollbar-thumb {
+  background-color: #ff8933;
+  outline: 1px solid #ff8933;
+}
+.quizWrap .quizList {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  /* padding: 10px 10px; */
+  padding: 10px 0px;
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid #f1f1f1;
+}
+.quizWrap .quizList:last-of-type {
+  border-bottom: 0;
+}
+.quizName {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* width: 60%; */
+  padding-right: 10px;
+}
+.quizWrap h3 {
+  position: relative;
+  text-align: left;
+  color: #000;
+  /* font-family: Poppins; */
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  padding-bottom: 3px;
+}
+.quizWrap p {
+  position: relative;
+  text-align: left;
+  color: #666;
+  /* font-family: Poppins; */
+  font-size: 13px;
+  line-height: 16px;
+  font-weight: 400;
+}
+.quizWrap .dueDate,
+.quizWrap .time {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.quizWrap .dueDate label,
+.quizWrap .time label {
+  color: #333;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: normal;
+}
+.quizWrap .dueDate .date,
+.quizWrap .time .duration {
+  color: rgba(0, 0, 0, 0.8);
+  font-family: Poppins;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  min-width: 90px;
+}
+.quizWrap .btnstartQuiz {
+  font-size: 13px;
+  line-height: 34px;
+  padding: 0 10px;
+  background: #fff;
+  color: #ff8933;
+  border: 1px solid #ff8933;
+  text-align: center;
+  display: inline-block;
+  font-family: poppins;
+  font-weight: 500;
+  border-radius: 5px;
+  text-decoration: none;
+  height: 34px;
+  min-width: 90px;
+  transition: all 0.3s ease-in-out;
+}
+.quizWrap .btnstartQuiz:hover {
+  color: #fff;
+  background: #ff8933;
+}
+.quizWrap .policyList:last-of-type {
+  border-bottom: 0;
+}
+.quizWrap .policyList:hover {
+  background: #f1f1f1;
+}
+.quizWrap a.btnDownload,
+.quizWrap a.btnView {
+  position: absolute;
+  top: 15px;
+  right: 10px;
+  font-size: 12px;
+  line-height: 14px;
+  text-decoration: underline;
+  color: #666;
+  padding: 0;
+  transition: all 0.3s ease-in-out;
+}
+.quizWrap a.btnDownload:hover,
+.quizWrap a.btnView:hover {
+  color: #c18000;
+}
+.quizWrap a.btnView {
+  right: 90px;
+}
+.quizWrap p {
+  position: relative;
+  text-align: left;
+  color: #000;
+  opacity: 0.6;
+  /* font-size: 12px; */
+  font-size: 15px;
+  /* line-height: 16px; */
+  line-height: 25px;
+  font-weight: 300;
+}
+@media screen and (max-width: 1200px) {
+  .quizWrap {
+    width: 100%;
+    margin-bottom: 0;
+  }
+}
+@media screen and (max-width: 767px) {
+  .quizWrap {
+    padding: 15px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.05);
+  }
+  .quizWrap .head h2 {
+    font-size: 16px;
+    line-height: 16px;
+  }
+  .quizWrap .quizList {
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: start;
+    padding: 10px 0;
+  }
+  .quizName {
+    width: 100%;
+    padding-right: 0;
+  }
+  .quizWrap h3 {
+    font-size: 14px;
+    line-height: 16px;
+    padding-bottom: 5px;
+  }
+  .quizWrap .dueDate,
+  .quizWrap .time {
+    margin: 5px 0;
+    flex-direction: initial;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .quizWrap .dueDate .date,
+  .quizWrap .time .duration {
+    font-size: 12px;
+    font-weight: 500;
+    text-align: right;
+  }
+  .quizWrap .btnstartQuiz {
+    font-size: 12px;
+    line-height: 32px;
+    height: 32px;
+    min-width: 90px;
+    margin-top: 5px;
+  }
+  .quizListWrap::-webkit-scrollbar {
+    width: 1px;
+  }
+}

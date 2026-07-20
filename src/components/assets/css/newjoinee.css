@@ -1,0 +1,136 @@
+.newJoineeWrap {
+  padding: 25px;
+  /* width: calc(33.33% - 15px); */
+  width: calc(25% - 15px);
+  position: relative;
+  /* border-radius: 10px; */
+  border-radius: 5px;
+  background: #6f5490 url(../images/hr_dashboard/new_joinee_icon.svg) no-repeat
+    left bottom;
+  box-shadow: 10px 10px 30px 0 rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.newJoineeWrap h2 {
+  position: relative;
+  color: #fff;
+  font-family: Poppins;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.newJoineeWrap .js-newjoineSlider {
+  margin: auto;
+  width: 250px;
+  z-index: 0;
+}
+.newJoineeWrap .items {
+  position: relative;
+  text-align: center;
+  width: 100%;
+  margin: auto;
+}
+.newJoineeWrap .imgWrap {
+  margin: auto;
+  width: 120px;
+  height: 120px;
+  text-align: center;
+  line-height: 120px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  box-shadow: 0 0 25px 0 rgba(0, 0, 0, 0.2);
+  margin-bottom: 10px;
+}
+.newJoineeWrap .imgWrap img {
+  width: 100%;
+}
+.newJoineeWrap .name {
+  color: #fff;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: capitalize;
+  text-align: center;
+}
+.newJoineeWrap .desgination,
+.newJoineeWrap .jdate,
+.newJoineeWrap .location {
+  color: #fff;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  text-transform: capitalize;
+  opacity: 0.8;
+  display: block;
+}
+.newJoineeWrap .jdate,
+.newJoineeWrap .location {
+  font-size: 14px;
+}
+.newJoineeWrap .location {
+  margin-bottom: 15px;
+}
+.newJoineeWrap .owl-dots {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.newJoineeWrap .owl-carousel button.owl-dot {
+  height: 8px;
+  width: 8px;
+  background-color: rgba(47, 20, 79, 0.7);
+  border-radius: 50%;
+  margin-right: 4px;
+  transition: all 0.4s ease;
+}
+.newJoineeWrap .owl-carousel button.owl-dot.active {
+  background-color: #ff8933;
+  width: 40px;
+  border-radius: 30px;
+}
+.btnAllJoinee {
+  color: #fff;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-transform: capitalize;
+  display: inline-block;
+  margin: 20px 0 10px;
+}
+@media screen and (max-width: 1080px) {
+  .newJoineeWrap {
+    width: calc(50% - 10px);
+  }
+}
+@media screen and (max-width: 767px) {
+  .newJoineeWrap {
+    padding: 15px;
+    width: 100%;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.05);
+  }
+  .newJoineeWrap h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .newJoineeWrap .name {
+    font-size: 18px;
+  }
+  .newJoineeWrap .desgination,
+  .newJoineeWrap .jdate,
+  .newJoineeWrap .location {
+    font-size: 14px;
+  }
+}

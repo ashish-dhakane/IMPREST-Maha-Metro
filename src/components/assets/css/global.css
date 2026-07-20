@@ -1,0 +1,760 @@
+@font-face {
+    font-family: OpenSansRegular;
+    src: url(../fonts/OpenSans-Regular.eot);
+    src: url(../fonts/OpenSans-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Regular.woff2) format("woff2"), url(../fonts/OpenSans-Regular.woff) format("woff"), url(../fonts/OpenSans-Regular.ttf) format("truetype"), url(../fonts/OpenSans-Regular.svg#OpenSans-Regular) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansSemiBold;
+    src: url(../fonts/OpenSans-SemiBold.eot);
+    src: url(../fonts/OpenSans-SemiBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-SemiBold.woff2) format("woff2"), url(../fonts/OpenSans-SemiBold.woff) format("woff"), url(../fonts/OpenSans-SemiBold.ttf) format("truetype"), url(../fonts/OpenSans-SemiBold.svg#OpenSans-SemiBold) format("svg");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansMedium;
+    src: url(../fonts/OpenSans-Medium.eot);
+    src: url(../fonts/OpenSans-Medium.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Medium.woff2) format("woff2"), url(../fonts/OpenSans-Medium.woff) format("woff"), url(../fonts/OpenSans-Medium.ttf) format("truetype"), url(../fonts/OpenSans-Medium.svg#OpenSans-Medium) format("svg");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansBold;
+    src: url(../fonts/OpenSans-Bold.eot);
+    src: url(../fonts/OpenSans-Bold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-Bold.woff2) format("woff2"), url(../fonts/OpenSans-Bold.woff) format("woff"), url(../fonts/OpenSans-Bold.ttf) format("truetype"), url(../fonts/OpenSans-Bold.svg#OpenSans-Bold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: OpenSansExtraBold;
+    src: url(../fonts/OpenSans-ExtraBold.eot);
+    src: url(../fonts/OpenSans-ExtraBold.eot?#iefix) format("embedded-opentype"), url(../fonts/OpenSans-ExtraBold.woff2) format("woff2"), url(../fonts/OpenSans-ExtraBold.woff) format("woff"), url(../fonts/OpenSans-ExtraBold.ttf) format("truetype"), url(../fonts/OpenSans-ExtraBold.svg#OpenSans-ExtraBold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+/* @font-face {
+    font-family: icomoon;
+    src: url(../fonts/icomoon.eot?2cr9hq);
+    src: url(../fonts/icomoon.eot?2cr9hq#iefix) format("embedded-opentype"), url(../fonts/icomoon.ttf?2cr9hq) format("truetype"), url(../fonts/icomoon.woff?2cr9hq) format("woff"), url(../fonts/icomoon.svg?2cr9hq#icomoon) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block
+} */
+/* @font-face {
+    font-family: icomoon;
+    src:  url(../fonts/icomoon.eot?bn37gt);
+    src:  url(../fonts/icomoon.eot?bn37gt#iefix) format('embedded-opentype'),
+      url(../fonts/icomoon.ttf?bn37gt) format('truetype'),
+      url(../fonts/icomoon.woff?bn37gt) format('woff'),
+      url(../fonts/icomoon.svg?bn37gt#icomoon) format('svg');
+    font-style: normal;
+    font-display: block;
+  }
+[class*=" icon-"],
+[class^=icon-] {
+    font-family: icomoon !important;
+    speak: never;
+    font-style: normal;
+    font-weight: 600;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+.icon-close:before {
+  content: "\e91d"
+}
+
+.icon-refresh:before {
+  content: "\e91e"
+}
+
+.icon-add:before {
+  content: "\e91c"
+}
+
+.icon-add-user:before {
+  content: "\e918"
+}
+
+.icon-update:before {
+  content: "\e919"
+}
+
+.icon-delete:before {
+  content: "\e91a"
+}
+
+.icon-edit:before {
+  content: "\e91b"
+}
+.icon-table:before {
+  content: "\e917"
+}
+.icon-icon-9:before {
+  content: "\e917";
+}
+.icon-icon-8:before {
+  content: "\e918";
+}
+.icon-icon-7:before {
+  content: "\e919";
+}
+.icon-icon-6:before {
+  content: "\e91a";
+}
+.icon-icon-5:before {
+  content: "\e91b";
+}
+.icon-icon-4:before {
+  content: "\e91c";
+}
+.icon-icon-3:before {
+  content: "\e91d";
+}
+.icon-icon-2:before {
+  content: "\e91e";
+}
+.icon-train-movement-request:before {
+  content: "\e91f";
+}
+.icon-train-repair:before {
+  content: "\e920";
+}
+.icon-train-fitness:before {
+  content: "\e921";
+}
+.icon-railway-station-2:before {
+  content: "\e922";
+}
+.icon-train-route:before {
+  content: "\e923";
+}
+.icon-train:before {
+  content: "\e924";
+}
+.icon-log-sheet-2:before {
+  content: "\e92a";
+}
+.icon-log-sheet-1:before {
+  content: "\e92b";
+}
+.icon-railway:before {
+  content: "\e92c";
+}
+.icon-crew-management-system:before {
+  content: "\e92d";
+  color: #474747;
+}
+.icon-railway-station-1:before {
+  content: "\e92e";
+}
+.icon-logout-2:before {
+  content: "\e92f";
+}
+.icon-logout-1:before {
+  content: "\e930";
+}
+.icon-join-inspection:before {
+  content: "\e910";
+}
+.icon-progress-report:before {
+  content: "\e911";
+}
+.icon-reports2:before {
+  content: "\e912";
+}
+.icon-failure-notification:before {
+  content: "\e913";
+}
+.icon-breakdown-notification:before {
+  content: "\e914";
+}
+.icon-schedule-maintenance:before {
+  content: "\e915";
+}
+.icon-monthly-report:before {
+  content: "\e916";
+}
+.icon-eye-open:before {
+  content: "\e90d";
+}
+.icon-eye-closed:before {
+  content: "\e90c";
+}
+.icon-bell:before {
+  content: "\e90b";
+}
+.icon-analytics:before {
+  content: "\e90e";
+}
+.icon-bell2:before {
+    content: "\e90f";
+}
+.icon-right-arrow2:before {
+    content: "\e908";
+}
+.icon-notification:before {
+    content: "\e905";
+}
+.icon-right-arrow:before {
+    content: "\e906";
+}
+.icon-joint-inspection:before {
+    content: "\e900";
+}
+.icon-maintenance:before {
+    content: "\e901";
+}
+.icon-dashboard:before {
+    content: "\e902";
+}
+.icon-logout:before {
+    content: "\e903";
+}
+.icon-reports:before {
+    content: "\e904";
+}
+.icon-setting:before {
+    content: "\e907";
+}
+.icon-search:before {
+    content: "\e909";
+}
+.icon-collaps:before {
+    content: "\e90a";
+} */
+@font-face {
+  font-family: icomoon;
+  src:  url(../fonts/icomoon.eot?eei6ru);
+  src:  url(../fonts/icomoon.eot?eei6ru#iefix) format('embedded-opentype'),
+    url(../fonts/icomoon.ttf?eei6ru) format('truetype'),
+    url(../fonts/icomoon.woff?eei6ru) format('woff'),
+    url(../fonts/icomoon.svg?eei6ru#icomoon) format('svg');
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  /* font-weight: normal; */
+  font-weight: 600;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-edit:before {
+  content: "\e929";
+}
+.icon-delete:before {
+  content: "\e9ac";
+}
+.icon-inspection:before {
+  content: "\e917";
+}
+.icon-inspection1:before {
+  content: "\e918";
+}
+.icon-controlCentre:before {
+  content: "\e919";
+}
+.icon-controlCentre1:before {
+  content: "\e91a";
+}
+.icon-icon-7:before {
+  content: "\e91b";
+}
+.icon-icon-6:before {
+  content: "\e91c";
+}
+.icon-icon-5:before {
+  content: "\e91d";
+}
+.icon-sschedule-maintenance:before {
+  content: "\e91e";
+}
+.icon-icon-3:before {
+  content: "\e91f";
+}
+.icon-jointInspection:before {
+  content: "\e920";
+}
+.icon-DepartmentJointInspection:before {
+  content: "\e921";
+}
+.icon-train-movement-request:before {
+  content: "\e922";
+}
+.icon-train-repair:before {
+  content: "\e923";
+}
+.icon-train-fitness:before {
+  content: "\e924";
+}
+.icon-railway-station-2:before {
+  content: "\e925";
+}
+.icon-train-route:before {
+  content: "\e926";
+}
+.icon-train:before {
+  content: "\e927";
+}
+.icon-log-sheet-3 .path1:before {
+  content: "\e928";
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-3 .path2:before {
+  content: "\e931";
+  margin-left: -0.7060546875em;
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-3 .path3:before {
+  content: "\e932";
+  margin-left: -0.7060546875em;
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-3 .path4:before {
+  content: "\e933";
+  margin-left: -0.7060546875em;
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-3 .path5:before {
+  content: "\e934";
+  margin-left: -0.7060546875em;
+  color: rgb(255, 255, 255);
+}
+.icon-log-sheet-31 .path1:before {
+  content: "\e935";
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-31 .path2:before {
+  content: "\e936";
+  margin-left: -0.7060546875em;
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-31 .path3:before {
+  content: "\e937";
+  margin-left: -0.7060546875em;
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-31 .path4:before {
+  content: "\e938";
+  margin-left: -0.7060546875em;
+  color: rgb(0, 0, 0);
+}
+.icon-log-sheet-31 .path5:before {
+  content: "\e939";
+  margin-left: -0.7060546875em;
+  color: rgb(255, 255, 255);
+}
+.icon-log-sheet-2:before {
+  content: "\e92a";
+}
+.icon-log-sheet-1:before {
+  content: "\e92b";
+}
+.icon-railway:before {
+  content: "\e92c";
+}
+.icon-crew-management-system:before {
+  content: "\e92d";
+  /* color: #474747; */
+}
+.icon-railway-station-1:before {
+  content: "\e92e";
+}
+.icon-logout-2:before {
+  content: "\e92f";
+}
+.icon-logout-1:before {
+  content: "\e930";
+}
+.icon-join-inspection:before {
+  content: "\e910";
+}
+.icon-progress-report:before {
+  content: "\e911";
+}
+.icon-reports2:before {
+  content: "\e912";
+}
+.icon-failure-notification:before {
+  content: "\e913";
+}
+.icon-breakdown-notification:before {
+  content: "\e914";
+}
+.icon-schedule-maintenance:before {
+  content: "\e915";
+}
+.icon-monthly-report:before {
+  content: "\e916";
+}
+.icon-eye-open:before {
+  content: "\e90d";
+}
+.icon-eye-closed:before {
+  content: "\e90c";
+}
+.icon-bell:before {
+  content: "\e90b";
+}
+.icon-analytics:before {
+  content: "\e90e";
+}
+.icon-bell2:before {
+  content: "\e90f";
+}
+.icon-right-arrow2:before {
+  content: "\e908";
+}
+.icon-notification:before {
+  content: "\e905";
+}
+.icon-right-arrow:before {
+  content: "\e906";
+}
+.icon-joint-inspection:before {
+  content: "\e900";
+}
+.icon-maintenance:before {
+  content: "\e901";
+}
+.icon-dashboard:before {
+  content: "\e902";
+}
+.icon-logout:before {
+  content: "\e903";
+}
+.icon-reports:before {
+  content: "\e904";
+}
+.icon-setting:before {
+  content: "\e907";
+}
+.icon-search:before {
+  content: "\e909";
+}
+.icon-collaps:before {
+  content: "\e90a";
+}
+* {
+    margin: 0;
+    padding: 0
+}
+
+*,
+::after,
+::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body,
+html {
+    font-family: OpenSansRegular;
+    /* font-size: 10px; */
+    font-size: 13px !important;
+    /* line-height: 1.5; */
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0
+}
+
+body.noScroll,
+html.noScroll {
+    overflow: hidden;
+    width: 100%
+}
+
+body {
+    background: #f7f7f7 !important;
+    min-height: 100vh;
+    position: relative
+}
+
+.loaderWrap {
+    /* background: #fff; */
+    width: 100%;
+    height: 100vh;
+    /* position: absolute; */
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 999;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-align: center;
+    align-items: center
+}
+
+.loaderWrap .loader {
+    width: 100px;
+    height: 100px;
+    /* margin: auto; */
+    border: solid 5px #51a77f;
+    border-radius: 50%;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    -webkit-transition: all .8s ease-in;
+    -webkit-animation-name: rotate;
+    -webkit-animation-duration: 1.8s;
+    -webkit-animation-iteration-count: infinite;
+    -webkit-animation-timing-function: linear;
+    transition: all .8s ease-in;
+    animation-name: rotate;
+    animation-duration: 1.8s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative
+}
+
+.loaderWrap img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin: auto;
+    bottom: 0;
+    right: 0
+}
+
+#main {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex: 1;
+    flex: 1;
+    /* margin-left: 70px; */
+    margin-left: 81px;
+    transition: all .4s ease;
+    position: relative
+}
+
+#main.expand {
+    margin-left: 260px
+}
+
+.pageWrapper {
+    padding: 25px 25px 40px;
+    /* height: calc(100vh - 112px); */
+    min-height: 603px;
+    margin-top: 50px;
+}
+
+.pageTitle {
+    color: #3a3a3a;
+    font-size: 18px;
+    font-family: OpenSansMedium;
+    color: #343434;
+    border-bottom: 2px solid rgba(0, 0, 0, .1);
+    padding-bottom: 0;
+    margin-bottom: 20px
+}
+
+.pageTitle span {
+    display: inline-block;
+    border-bottom: 2px solid #f60;
+    position: relative;
+    padding-bottom: 10px;
+    padding-right: 5px;
+    bottom: -2px
+}
+
+.breadcrumb {
+    padding: 0 0 15px;
+    display: -ms-flexbox;
+    display: flex
+}
+.breadcrumb a {
+    text-decoration: none;
+    color:#ff8933;
+    /* color: #349ec8; */
+    font-family: OpenSansMedium;
+    font-size: 12px;
+    line-height: 14px
+}
+
+.breadcrumb a:hover {
+    color: #dd6109
+}
+
+.breadcrumb .icon-right-arrow2 {
+    margin: 0 5px;
+    color: #002450;
+    font-weight: 600;
+    opacity: .8
+}
+
+.breadcrumb span {
+    color: #343434;
+    font-family: OpenSansMedium;
+    font-size: 12px;
+    line-height: 14px
+}
+
+img[data-src] {
+    display: block;
+    min-height: 1px
+}
+
+img {
+    max-width: 100%
+}
+
+.navOverlay,
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .8);
+    /* z-index: 9; */
+    z-index:14;
+    /* display: none */
+}
+
+.navOverlay.show,
+.overlay.show {
+    display: block
+}
+
+.navOverlay {
+    z-index: 2;
+    height: 100vh
+}
+.btnDelete{
+    border: 0;
+    outline: 0;
+    padding: 1px 2px;
+    text-align: center;
+    font-family: OpenSansMedium;
+    color: #fff;
+    background: #e15244;
+    border-radius: 5px;
+    transition: all .3s ease;
+    font-size: 22px;
+    line-height: 30px !important;
+    min-width: 30px;
+    cursor: pointer;
+}
+.btnDelete:hover{
+    background: #6c0c03;
+    color:#fff;
+}
+.btnEdit{
+    border: 0;
+    outline: 0;
+    padding: 6px 7px;
+    text-align: center;
+    font-family: OpenSansMedium;
+    color: #fff;
+    background: #0fbbc3;
+    border-radius: 5px;
+    transition: all .3s ease;
+    font-size: 20px;
+    line-height: 30px;
+    min-width: 30px;
+    cursor: pointer;
+}
+.btnEdit:hover{
+    background: #07837f;
+    color:#fff;
+}
+.textFontHistory{
+    font-family: OpenSansMedium;
+    font-weight: 600;
+    font-size: 13px;
+    margin-left:5px;
+    margin-top: 0.5rem;
+}
+.tblNotificationPadding{
+    margin:2px !important;
+}
+.row1 {
+    display: -ms-flexbox;
+    display: flex;
+    gap: 20px;
+    grid-gap: 20px;
+    position: relative;
+    width: 100%;
+    margin: 0  0 30px 0;
+}
+@media screen and (max-width: 1200px) {
+    .row1 {
+      -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+    }
+  }
+@media screen and (max-width: 767px) {
+    .row1 {
+      gap: 15px;
+      grid-gap: 15px;
+    }
+  }
+@media only screen and (max-width:1080px) {
+    #main {
+        margin-left: 0
+    }
+
+    #main.expand {
+        margin-left: 0
+    }
+
+    .pageWrapper {
+        padding: 15px;
+        margin-top: 55px
+    }
+
+    .pageTitle {
+        font-size: 16px;
+        margin-bottom: 15px
+    }
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0)
+    }
+
+    to {
+        transform: rotate(360deg)
+    }
+}
